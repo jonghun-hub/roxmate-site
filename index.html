@@ -4,556 +4,148 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>록스메이트 - 피트니스 레이스 준비 앱</title>
-<meta name="description" content="록스메이트는 달리기 1km 8번과 스테이션 8개로 이뤄진 피트니스 레이스를 준비하는 무료 앱이에요. 레이스 모드, 목표 페이스, 내 기록과 겨루기, 가민·어메이즈핏·애플워치·갤럭시워치 지원.">
-<meta name="theme-color" content="#08090C">
+<meta name="description" content="1km 달리기 8번과 스테이션 8개. 구간마다 목표보다, 지난번의 나보다 몇 초 빠르고 늦은지 휴대폰과 워치에 보여 주는 무료 앱이에요.">
+<meta name="theme-color" content="#0E0F0C">
 <meta property="og:title" content="록스메이트 - 피트니스 레이스 준비 앱">
-<meta property="og:description" content="16구간을 한 구간씩. 목표 페이스, 내 기록과 겨루기, 워치 앱까지 모두 무료.">
+<meta property="og:description" content="1km 달리기 8번과 스테이션 8개. 구간마다 목표보다, 지난번의 나보다 몇 초 빠르고 늦은지 휴대폰과 워치에 보여 주는 무료 앱이에요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roxmate.kr/">
+<meta property="og:image" content="https://roxmate.kr/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://roxmate.kr/">
-<meta property="og:image" content="https://roxmate.kr/icon.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Noto+Sans+KR:wght@400;600;700;900&display=swap">
-<link rel="stylesheet" href="style.css">
-<style>.sn{display:inline-block;align-self:flex-start;width:fit-content;margin:0 0 10px;vertical-align:middle}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
 <script>
 // 언어: 저장된 선택 → 브라우저 언어(한국어면 ko, 아니면 en)
-(function(){var l;try{l=localStorage.getItem('rm-lang')}catch(e){}if(!l)l=/^ko/i.test(navigator.language||'ko')?'ko':'en';document.documentElement.dataset.l=l;document.documentElement.lang=l})();
+(function(){var l;try{l=localStorage.getItem('rm-lang')}catch(e){}if(l!=='ko'&&l!=='en')l=/^ko/i.test(navigator.language||'ko')?'ko':'en';document.documentElement.dataset.l=l;document.documentElement.lang=l})();
 </script>
 </head>
-<body>
-
-<div class="prog" id="prog" aria-hidden="true"></div>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="icon.png" alt="" width="34" height="34"><span lang="ko">록스메이트</span><span lang="en">Roxmate</span></a>
-    <nav class="links" aria-label="Menu">
-      <a href="#plan"><span lang="ko">페이스 계산기</span><span lang="en">Pace planner</span></a>
-      <a href="#features"><span lang="ko">기능</span><span lang="en">Features</span></a>
-      <a href="#watches"><span lang="ko">워치</span><span lang="en">Watches</span></a>
-      <a href="#faq"><span lang="ko">자주 묻는 질문</span><span lang="en">FAQ</span></a>
-      <a href="#contact"><span lang="ko">문의</span><span lang="en">Contact</span></a>
-    </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set="ko" aria-pressed="false">KO</button>
-      <button type="button" data-set="en" aria-pressed="false">EN</button>
-    </div>
-  </div>
-</header>
-
+<body class="site">
+<div class="note"><span lang="ko">출시 준비 중이에요. 안드로이드가 먼저, 아이폰이 그다음이에요.</span><span lang="en">Not out yet. Android first, then iPhone.</span></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top"><img src="icon.png" alt="" width="32" height="32"><span lang="ko">록스메이트</span><span lang="en">Roxmate</span></a>
+<nav class="links" aria-label="Menu"><a href="#features"><span lang="ko">기능</span><span lang="en">Features</span></a><a href="#watches"><span lang="ko">워치</span><span lang="en">Watches</span></a><a href="faq.html">FAQ</a><a href="help.html"><span lang="ko">도움말</span><span lang="en">Help</span></a></nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-set="ko">KO</button><button type="button" data-set="en">EN</button></div>
+</div></header>
 <main id="top">
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="tag"><i></i><span lang="ko">곧 출시 · 안드로이드 먼저, 아이폰은 다음</span><span lang="en">Coming soon · Android first, iPhone next</span></span>
-      <h1>
-        <span lang="ko"><span class="w" style="--d:0">16 SEGMENTS</span><span class="k"><span class="w" style="--d:1">한 구간씩,</span> <span class="w g" style="--d:2">이기는 레이스</span></span></span>
-        <span lang="en"><span class="w" style="--d:0">16 SEGMENTS.</span><br><span class="w g" style="--d:1">WIN EACH ONE.</span></span>
-      </h1>
-      <p class="lede">
-        <span lang="ko">달리기 1km 8번, 운동 스테이션 8개. 록스메이트가 구간마다 목표 페이스를 손목과 휴대폰에 띄워 주고, 레이스가 끝나면 어디서 시간을 잃었는지 짚어 줘요.</span>
-        <span lang="en">Eight 1 km runs, eight workout stations. Roxmate puts your target pace for every segment on your wrist and phone, then shows exactly where you lost time.</span>
-      </p>
-      <div class="ctas">
-        <a class="btn main" href="#plan"><span lang="ko">내 목표 페이스 짜 보기</span><span lang="en">Plan my race pace</span> →</a>
-        <div class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17l14-8.5z"/></svg><div><small lang="ko">곧 출시</small><small lang="en">Coming soon</small><b>Google Play</b></div></div>
-        <div class="store"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#F5F6F8" stroke-width="2"/><circle cx="12" cy="18" r="1.3"/></svg><div><small lang="ko">준비 중</small><small lang="en">In the works</small><b>App Store</b></div></div>
-      </div>
-    </div>
-
-    <div>
-      <div class="stage">
-        <div class="phone" aria-label="레이스 모드 화면 시뮬레이션">
-          <div class="screen">
-            <div class="notch"></div>
-            <div class="s-top"><span lang="ko">레이스 모드 · 목표 1:20:00</span><span lang="en">Race Mode · goal 1:20:00</span><b id="simIdx">1 / 16</b></div>
-            <div class="ringbox">
-              <svg viewBox="0 0 100 100" aria-hidden="true">
-                <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A2C"/><stop offset="1" stop-color="#FF2D6F"/></linearGradient></defs>
-                <circle cx="50" cy="50" r="44" fill="none" stroke="#20242F" stroke-width="7"/>
-                <circle id="simRing" cx="50" cy="50" r="44" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="276.5"/>
-              </svg>
-              <div class="ringtxt">
-                <span class="nm" id="simName">Run 1</span>
-                <b id="simClock">0:00</b>
-                <span class="dl" id="simDelta">-0:00</span>
-                <span class="tot" id="simTotal">0:00</span>
-              </div>
-            </div>
-            <div class="segs">
-              <div class="seg"><span id="simPrevN">—</span><b id="simPrevT">—</b></div>
-              <div class="seg now"><span id="simNowN">—</span><b id="simNowT">—</b></div>
-              <div class="seg"><span id="simNextN">—</span><b id="simNextT">—</b></div>
-            </div>
-          </div>
-        </div>
-        <div class="watch" id="simWatch" aria-hidden="true">
-          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#17191F" stroke-width="6"/><circle id="wRing" cx="50" cy="50" r="46" fill="none" stroke="#00F0FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="289"/></svg>
-          <div class="wt"><span id="wName">Run 1</span><b id="wClock">0:00</b><em id="wDelta">-0:00</em><i id="wHr">♥ 148</i></div>
-        </div>
-      </div>
-      <p class="note"><span lang="ko">개발 중인 앱 화면을 따라 그린 시뮬레이션이에요. 실제보다 빨리 흘러가요.</span><span lang="en">A sped-up simulation drawn from the app in development.</span></p>
-    </div>
-  </div>
-</section>
-
-<div class="facts">
-  <div><b class="g">16</b><span lang="ko">구간을 순서대로 안내</span><span lang="en">segments, guided in order</span></div>
-  <div><b class="g">4</b><span lang="ko">워치 플랫폼</span><span lang="en">watch platforms</span></div>
-  <div><b class="g">8</b><span lang="ko">개 언어</span><span lang="en">languages</span></div>
-  <div><b class="g" lang="ko">0원</b><b class="g" lang="en">$0</b><span lang="ko">지금은 모든 기능 무료</span><span lang="en">every feature free today</span></div>
+<div class="hero">
+<div class="wrap say">
+<h1><span lang="ko">지금 몇 초 늦었는지 알고 뛰세요</span><span lang="en">Know your gap at every segment</span></h1>
+<p><span lang="ko">1km 달리기 8번, 스테이션 8개. 록스메이트는 구간마다 목표와의 차이를 휴대폰과 워치에 보여 줘요.</span><span lang="en">Eight 1 km runs, eight stations. Roxmate shows how far you are from your target on your phone and watch.</span></p>
+<a class="go" href="#plan"><span lang="ko">내 목표 시간 나눠 보기</span><span lang="en">Split my goal time</span></a>
 </div>
-
-<div class="course">
-  <div class="wrap">
-    <span class="eyebrow"><span lang="ko">레이스 구성</span><span lang="en">The course</span></span>
-    <h2><span lang="ko">달리고, 버티고, 다시 달리고</span><span lang="en">Run. Grind. Run again.</span></h2>
-    <p class="sec-lede" style="margin:0"><span lang="ko">1km 달리기 뒤에 스테이션 하나, 그렇게 여덟 번. 위 화면이 지나가는 구간이 여기서도 빛나요.</span><span lang="en">A 1 km run, then a station, eight times over. The segment playing above lights up here too.</span></p>
-    <div class="bar" id="bar" aria-hidden="true"></div>
-    <div class="stations" id="stations"></div>
-  </div>
+<div class="show"><div class="wrap">
+<figure><img src="img/watch-race.webp" width="454" height="454" alt=""><figcaption><span lang="ko">22초 앞설 때</span><span lang="en">22 seconds ahead</span></figcaption></figure>
+<div class="device"><img lang="ko" src="img/race-ko.webp" width="780" height="1016" alt="레이스 모드 화면. 슬레드 푸시 3분 12초, 목표보다 28초 늦음"><img lang="en" src="img/race-en.webp" width="780" height="1016" alt="Race Mode on the sled push at 3:12, 28 seconds behind goal"></div>
+<figure><img src="img/watch-behind.webp" width="454" height="454" alt=""><figcaption><span lang="ko">20초 늦었을 때</span><span lang="en">20 seconds behind</span></figcaption></figure>
+</div></div>
 </div>
+<div class="band"><div class="wrap facts">
+<div><b>16</b><span lang="ko">구간마다<br>목표와 비교</span><span lang="en">segments, each<br>against a target</span></div>
+<div><b>126</b><span lang="ko">가민 모델에<br>맞춘 워치 앱</span><span lang="en">Garmin models<br>covered</span></div>
+<div><b>8</b><span lang="ko">개 언어로<br>쓸 수 있어요</span><span lang="en">languages<br>in the app</span></div>
+<div><b><span lang="ko">0원</span><span lang="en">$0</span></b><span lang="ko">1.0의<br>모든 기능</span><span lang="en">for everything<br>in 1.0</span></div>
+</div></div>
 
-<section id="plan">
-  <div class="wrap">
-    <span class="eyebrow"><span lang="ko">지금 바로 써 보기</span><span lang="en">Try it now</span></span>
-    <h2><span lang="ko">목표 시간만 정하면, 구간 목표는 저희가</span><span lang="en">Pick a finish time. We'll split it for you.</span></h2>
-    <p class="sec-lede"><span lang="ko">앱에 들어 있는 것과 같은 계산이에요. 달리기는 뒤로 갈수록 느려지는 것까지 반영해 16구간과 이동 구간(록스존)에 나눠요.</span><span lang="en">The same math as in the app. It spreads your time over 16 segments and the transition zone, allowing for runs that get slower as the race goes on.</span></p>
-    <div class="planner">
-      <div class="pctl">
-        <label for="goal"><span lang="ko">목표 완주 시간</span><span lang="en">Goal finish time</span></label>
-        <div class="goal" id="goalOut">1:20:00</div>
-        <input type="range" id="goal" min="55" max="120" step="1" value="80" aria-describedby="goalOut">
-        <div class="presets" id="presets"></div>
-        <div class="pstats">
-          <div><b id="avgRun">—</b><span lang="ko">1km 평균 목표</span><span lang="en">avg target per km</span></div>
-          <div><b id="runTot">—</b><span lang="ko">달리기 합계</span><span lang="en">total running</span></div>
-          <div><b id="staTot">—</b><span lang="ko">스테이션 합계</span><span lang="en">total stations</span></div>
-          <div><b id="rzTot">—</b><span lang="ko">록스존(이동)</span><span lang="en">transitions</span></div>
-        </div>
-      </div>
-      <div>
-        <div class="prows" id="prows"></div>
-        <p class="pnote"><span lang="ko">앱에서는 이 목표로 레이스 모드가 구간마다 앞섬·늦음을 알려 주고, 내 연습 기록에 맞춰 목표를 더 다듬어요.</span><span lang="en">In the app, Race Mode tracks you against these targets and refines them from your own training times.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="plan"><div class="wrap">
+<h2><span lang="ko">목표 시간을 구간별로 나눠 보세요</span><span lang="en">Split your goal time</span></h2>
+<p class="lede"><span lang="ko">막대를 움직이면 구간별 목표가 바뀌어요. 뒤로 갈수록 달리기가 느려지는 것도 계산에 넣었어요.</span><span lang="en">Move the slider and every split changes. It allows for your runs slowing down late in the race.</span></p>
+<div class="sheet">
+<div>
+<label for="goal"><span lang="ko">목표 완주 시간</span><span lang="en">Goal finish time</span></label>
+<div class="goal" id="goalOut">1:20:00</div>
+<input type="range" id="goal" min="55" max="120" step="1" value="80">
+<div class="presets" id="presets"></div>
+<p class="fine"><span lang="ko">이동 시간(록스존)은 맨 아래에 따로 적었어요. 앱에서는 각 구간에 나눠 넣어요.</span><span lang="en">Transition time (roxzone) has its own line at the bottom. The app spreads it across the segments.</span></p>
+</div>
+<div>
+<table class="splits"><thead><tr><th colspan="2"><span lang="ko">달리기</span><span lang="en">Runs</span></th><th class="t" id="runTot"></th><th class="gap"><span lang="ko">스테이션</span><span lang="en">Stations</span></th><th class="t" id="staTot"></th></tr></thead>
+<tbody><tr><td class="n">1</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="0"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">스키에르그</span><span lang="en">SkiErg</span><small>1,000m</small></td><td class="t" data-s="0"></td></tr><tr><td class="n">2</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="1"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">슬레드 푸시</span><span lang="en">Sled push</span><small>50m</small></td><td class="t" data-s="1"></td></tr><tr><td class="n">3</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="2"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">슬레드 풀</span><span lang="en">Sled pull</span><small>50m</small></td><td class="t" data-s="2"></td></tr><tr><td class="n">4</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="3"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">버피 브로드 점프</span><span lang="en">Burpee broad jump</span><small>80m</small></td><td class="t" data-s="3"></td></tr><tr><td class="n">5</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="4"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">로잉</span><span lang="en">Rowing</span><small>1,000m</small></td><td class="t" data-s="4"></td></tr><tr><td class="n">6</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="5"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">파머스 캐리</span><span lang="en">Farmers carry</span><small>200m</small></td><td class="t" data-s="5"></td></tr><tr><td class="n">7</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="6"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">샌드백 런지</span><span lang="en">Sandbag lunges</span><small>100m</small></td><td class="t" data-s="6"></td></tr><tr><td class="n">8</td><td><i style="--c:var(--run)"></i><span lang="ko">달리기</span><span lang="en">Run</span><small>1km</small></td><td class="t" data-r="7"></td><td class="gap"><i style="--c:var(--sta)"></i><span lang="ko">월볼</span><span lang="en">Wall balls</span><small><span lang="ko">100회</span><span lang="en">100 reps</span></small></td><td class="t" data-s="7"></td></tr></tbody>
+<tfoot><tr><td colspan="4"><span lang="ko">이동 시간 합계</span><span lang="en">Transitions, total</span></td><td class="t" id="rzTot"></td></tr></tfoot></table>
+</div></div></div></section>
 
-<section id="features" style="background:var(--bg2)">
-  <div class="wrap">
-    <span class="eyebrow"><span lang="ko">기능</span><span lang="en">Features</span></span>
-    <h2 style="margin-bottom:56px"><span lang="ko">레이스 날을 위해 만든 것만</span><span lang="en">Built for race day, nothing else</span></h2>
-    <div class="scrolly" id="scrolly">
-      <div class="steps">
-        <article class="step" data-s="0">
-          <span class="snum">01</span> <span class="pill2 soon sn"><span lang="ko">출시 뒤 업데이트</span><span lang="en">After launch</span></span>
-          <h3><span lang="ko">관중석에서도 <span class="g">구간마다 실시간</span></span><span lang="en">Follow every split, <span class="g">live</span></span></h3>
-          <p><span lang="ko">레이스를 시작하면 6자리 코드가 생겨요. 친구, 코치, 더블스 파트너가 코드만 넣으면 지금 몇 번째 구간인지, 예상 완주 시간은 얼마인지 바로 따라 봐요.</span><span lang="en">Start a race and you get a 6-character code. Friends, coaches and doubles partners enter it to see which segment you're on and your projected finish.</span></p>
-          <ul class="ticks">
-            <li lang="ko">워치에서 누른 구간이 바로 반영돼요</li><li lang="en">Splits from your watch show up instantly</li>
-            <li lang="ko">코드를 아는 사람만 볼 수 있어요</li><li lang="en">Only people with your code can watch</li>
-            <li lang="ko">라이브 기록은 24시간 뒤 사라져요</li><li lang="en">Live sessions disappear after 24 hours</li>
-          </ul>
-        </article>
-        <article class="step" data-s="1">
-          <span class="snum">02</span>
-          <h3><span lang="ko">끝나면 바로, <span class="g">어디서 잃었는지</span></span><span lang="en">Know <span class="g">where the time went</span></span></h3>
-          <p><span lang="ko">기록을 넣거나 워치에서 가져오면 구간마다 목표와 비교해 시간을 가장 많이 잃은 세 곳을 짚고, 다음 연습 거리를 알려 줘요. 장비가 없을 때 대신할 운동도 함께요.</span><span lang="en">Enter a result or pull it from your watch. Roxmate compares every segment with your goal, picks the three biggest losses and tells you what to train next, with no-equipment alternatives.</span></p>
-          <ul class="ticks">
-            <li lang="ko">대회별 기록을 나란히 비교</li><li lang="en">Compare your races side by side</li>
-            <li lang="ko">가민 .fit 파일, 어메이즈핏 코드로 불러오기</li><li lang="en">Import Garmin .fit files or an Amazfit code</li>
-            <li lang="ko">애플 건강·헬스 커넥트에 구간별 저장</li><li lang="en">Saves each segment to Apple Health or Health Connect</li>
-          </ul>
-        </article>
-        <article class="step" data-s="2">
-          <span class="snum">03</span>
-          <h3><span lang="ko">땀의 기록을 <span class="g">자랑할 만한 한 장</span>으로</span><span lang="en">Turn the effort into <span class="g">a story worth posting</span></span></h3>
-          <p><span lang="ko">운동 사진 위에 완주 시간과 구간 기록을 얹어요. 디자인 네 가지 중에 고르고, 손가락으로 옮기고 키워서 인스타그램 스토리나 카카오톡으로 바로 보내요.</span><span lang="en">Lay your finish time and splits over a workout photo. Pick one of four designs, drag and pinch to fit, and send it to Instagram Stories or KakaoTalk.</span></p>
-          <ul class="ticks">
-            <li lang="ko">스토리 9:16, 피드 4:5</li><li lang="en">Story 9:16 and feed 4:5</li>
-            <li lang="ko">사진은 휴대폰 밖으로 나가지 않아요</li><li lang="en">Your photo never leaves your phone</li>
-          </ul>
-        </article>
-        <article class="step" data-s="3">
-          <span class="snum">04</span>
-          <h3><span lang="ko">대회와 티켓, <span class="g">놓치지 않게</span></span><span lang="en">Never miss <span class="g">a race or a ticket sale</span></span></h3>
-          <p><span lang="ko">대회 일정과 부문별 티켓 상태를 한 화면에서 봐요. 관심 대회를 켜 두면 티켓 오픈과 대회 날이 다가올 때 알려 주고, 공식 구매 페이지로 바로 갈 수 있어요.</span><span lang="en">See race dates and ticket status for each division on one screen. Follow a race to be reminded before sales open and before race day, with one tap to the official ticket page.</span></p>
-          <ul class="ticks">
-            <li lang="ko">티켓 오픈 10분 전, 대회 1주 전 알림</li><li lang="en">Reminders 10 minutes before sales open and a week before race day</li>
-            <li lang="ko">취소표 알림은 출시 뒤 업데이트로 열려요</li><li lang="en">Returned-ticket alerts arrive in an update after launch</li>
-          </ul>
-        </article>
-      </div>
+<section id="features"><div class="wrap row">
+<div>
+<h2><span lang="ko">지난번의 나와 겨루기</span><span lang="en">Race your last result</span></h2>
+<p><span lang="ko">혼자 훈련해도 상대가 있어요. 지난 기록을 하나 고르면 구간마다 그때보다 빠른지 늦은지 나오고, 끝나면 16구간 중 몇 구간을 이겼는지 알려 줘요.</span><span lang="en">Pick a past result and you have someone to chase, even training alone. Every segment shows whether you are ahead of it, and the finish screen tells you how many of the 16 you won.</span></p>
+</div>
+<div class="vs"><figure><img src="img/watch-start.webp" width="454" height="454" alt=""><figcaption><span lang="ko">출발 전. 12월 12일 기록을 골랐어요.</span><span lang="en">Before the start, against December 12.</span></figcaption></figure><figure><img src="img/watch-finish.webp" width="454" height="454" alt=""><figcaption><span lang="ko">4분 30초 단축. 16구간 중 15구간 승리.</span><span lang="en">4:30 faster, 15 of 16 segments won.</span></figcaption></figure></div>
+</div></section>
 
-      <div class="sticky">
-        <div class="dots" id="sdots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <div class="phone" id="sphone">
-          <div class="screen">
-            <div class="notch"></div>
-            <!-- 01 라이브 -->
-            <div class="scr" data-s="0">
-              <div class="s-top"><span>LIVE · X4KDC8</span><b><span class="dot" style="display:inline-block"></span></b></div>
-              <div class="livehead"><div class="av" lang="ko">지</div><div class="av" lang="en">J</div><div><b lang="ko">지수</b><b lang="en">Jisoo</b><div style="font-size:12px;color:var(--muted)" lang="ko">오픈 여자 · 예시</div><div style="font-size:12px;color:var(--muted)" lang="en">Open women · example</div></div></div>
-              <div style="font-size:13px;color:var(--sta);font-weight:800" lang="ko">지금: 로잉 1,000m</div><div style="font-size:13px;color:var(--sta);font-weight:800" lang="en">Now: Rowing 1,000 m</div>
-              <div class="big-t" id="liveClock">42:18</div>
-              <div class="mini16" id="liveBar"></div>
-              <div class="kv">
-                <div><span lang="ko">예상 완주</span><span lang="en">Projected</span><b>1:21:40</b></div>
-                <div><span lang="ko">목표 대비</span><span lang="en">vs goal</span><b style="color:var(--late)">+1:40</b></div>
-                <div><span lang="ko">마지막 구간</span><span lang="en">Last split</span><b>5:34</b></div>
-                <div><span lang="ko">구간</span><span lang="en">Segment</span><b>10/16</b></div>
-              </div>
-              <div class="cheer"><i class="dot"></i><span lang="ko">친구 2명이 지켜보는 중</span><span lang="en">2 friends watching</span></div>
-            </div>
-            <!-- 02 분석 -->
-            <div class="scr" data-s="1">
-              <div class="s-top"><span lang="ko">구간 분석 · 예시</span><span lang="en">Split analysis · example</span><b>1:23:05</b></div>
-              <div style="margin-top:12px;font-weight:800;font-size:15px" lang="ko">시간을 잃은 곳 TOP 3</div><div style="margin-top:12px;font-weight:800;font-size:15px" lang="en">Top 3 time losses</div>
-              <div class="loss">
-                <div><div class="t"><span lang="ko">월볼</span><span lang="en">Wall balls</span><b>+1:12</b></div><div class="bx"><i style="--w:100%"></i></div></div>
-                <div><div class="t"><span lang="ko">슬레드 풀</span><span lang="en">Sled pull</span><b>+0:48</b></div><div class="bx"><i style="--w:67%"></i></div></div>
-                <div><div class="t"><span lang="ko">달리기 7</span><span lang="en">Run 7</span><b>+0:31</b></div><div class="bx"><i style="--w:43%"></i></div></div>
-              </div>
-              <div class="kv">
-                <div><span lang="ko">목표보다</span><span lang="en">vs goal</span><b style="color:var(--late)">+3:05</b></div>
-                <div><span lang="ko">가장 잘한 구간</span><span lang="en">Best segment</span><b style="color:var(--good)" lang="ko">스키 -0:20</b><b style="color:var(--good)" lang="en">Ski -0:20</b></div>
-              </div>
-              <div class="tip" lang="ko">다음 연습: 지친 상태에서 월볼 20개씩 5세트. 공이 없으면 스쿼트 스러스터로 대신해요.</div>
-              <div class="tip" lang="en">Next session: 5 × 20 wall balls on tired legs. No ball? Swap in squat thrusters.</div>
-            </div>
-            <!-- 03 사진 카드 -->
-            <div class="scr full" data-s="2">
-              <div class="story">
-                <svg class="bg" viewBox="0 0 270 480" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"><path d="M-20 360 Q135 250 290 330"/><path d="M-20 390 Q135 280 290 360"/><path d="M-20 420 Q135 310 290 390"/></g><circle cx="200" cy="120" r="60" fill="#FFB36B" fill-opacity=".35"/></svg>
-                <div class="logo"><img src="icon.png" alt=""><span lang="ko">록스메이트</span><span lang="en">Roxmate</span></div>
-                <div class="over">
-                  <small lang="ko">대회 날 · 오픈 · 예시</small><small lang="en">Race day · Open · example</small>
-                  <b>1:18:42</b>
-                  <div class="sp">
-                    <span><em lang="ko">스키</em><em lang="en">Ski</em>4:41</span><span><em lang="ko">푸시</em><em lang="en">Push</em>3:52</span><span><em lang="ko">로잉</em><em lang="en">Row</em>4:55</span><span><em lang="ko">월볼</em><em lang="en">Wall</em>5:48</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <!-- 04 알림 -->
-            <div class="scr lock" data-s="3">
-              <div class="lockt">9:50</div>
-              <div class="lockd" lang="ko">12월 26일 토요일</div><div class="lockd" lang="en">Saturday, December 26</div>
-              <div class="notis">
-                <div class="noti hot"><img src="icon.png" alt=""><div><b lang="ko">티켓 판매가 열렸어요</b><b lang="en">Tickets are on sale</b><span lang="ko">눌러서 공식 구매 페이지로 가요.</span><span lang="en">Tap to open the official page.</span></div></div>
-                <div class="noti"><img src="icon.png" alt=""><div><b lang="ko">티켓 오픈 10분 전</b><b lang="en">Sales open in 10 minutes</b><span lang="ko">관심 대회의 일반 판매가 곧 시작돼요.</span><span lang="en">General sale for your race starts soon.</span></div></div>
-                <div class="noti"><img src="icon.png" alt=""><div><b lang="ko">대회까지 1주</b><b lang="en">One week to race day</b><span lang="ko">목표 페이스를 한 번 더 확인해 보세요.</span><span lang="en">Give your target pace one more look.</span></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+<section><div class="wrap row">
+<div class="shot"><img lang="ko" src="img/loss-ko.webp" width="780" height="905" alt="예시 기록 분석. 월볼 1분 14초, 슬레드 풀 54초, 샌드백 런지 47초를 잃음" loading="lazy"><img lang="en" src="img/loss-en.webp" width="780" height="905" alt="Sample analysis: 1:14 lost on wall balls, 0:54 on sled pull, 0:47 on lunges" loading="lazy"></div>
+<div>
+<h2><span lang="ko">시간을 어디서 잃었는지 보기</span><span lang="en">See where the time went</span></h2>
+<p><span lang="ko">목표보다 많이 늦은 구간부터 보여 주고 다음에 할 연습을 적어 줘요. 다니는 체육관에 썰매나 월볼이 없으면 대신할 운동도 나와요.</span><span lang="en">The segments that cost you most come first, each with something to train next. If your gym has no sled or wall balls, it suggests a substitute.</span></p>
+<p><span lang="ko">기록은 직접 넣거나 가민 파일로 불러와요.</span><span lang="en">Type your splits in or import a Garmin file.</span></p>
+</div></div></section>
 
-    <div class="grid" id="feat"></div>
-  </div>
-</section>
+<section><div class="wrap">
+<h2><span lang="ko">내 사진 위에 기록 올리기</span><span lang="en">Put your splits on your photo</span></h2>
+<p class="lede"><span lang="ko">넣을 숫자를 고르고 손가락으로 자리를 옮겨요. 배경 없는 투명 스티커로도 만들 수 있어요.</span><span lang="en">Pick the numbers and drag them into place, or make a sticker with no background.</span></p>
+<div class="cards"><img lang="ko" src="img/splits-ko.webp" width="755" height="950" alt="구간 표 디자인" loading="lazy"><img lang="en" src="img/splits-en.webp" width="755" height="950" alt="Splits design" loading="lazy"><img lang="ko" src="img/pulse-ko.webp" width="755" height="690" alt="심박 그래프 디자인" loading="lazy"><img lang="en" src="img/pulse-en.webp" width="755" height="690" alt="Heart rate design" loading="lazy"><img lang="ko" src="img/bold-ko.webp" width="755" height="600" alt="볼드 디자인" loading="lazy"><img lang="en" src="img/bold-en.webp" width="755" height="600" alt="Bold design" loading="lazy"></div>
+<p class="fine"><span lang="ko">앱에서 만든 예시 기록이에요. 디자인은 모두 7개예요.</span><span lang="en">Sample result, made in the app. There are seven designs.</span></p>
+</div></section>
 
-<section class="watches" id="watches">
-  <div class="wrap">
-    <span class="eyebrow" style="color:var(--run)"><span lang="ko">워치</span><span lang="en">Watches</span></span>
-    <h2><span lang="ko">고개 숙일 틈 없을 때, <span style="color:var(--run)">손목에서</span></span><span lang="en">When there's no time to look down, <span style="color:var(--run)">look at your wrist</span></span></h2>
-    <p class="sec-lede"><span lang="ko">숨이 찰 때도 한눈에 읽히도록 네온 색을 썼어요. 달리기는 시안, 스테이션은 핑크, 앞서면 라임, 늦으면 오렌지와 붉은 바탕. 버튼 한 번에 다음 구간이에요.</span><span lang="en">Neon colours you can read mid-sprint: cyan for runs, pink for stations, lime when ahead, orange on a red face when behind. One button for the next segment.</span></p>
-    <div class="wrow" id="wrow"></div>
-    <div class="chips">
-      <span style="--c:var(--run)"><b>●</b> <span lang="ko">달리기</span><span lang="en">Run</span></span>
-      <span style="--c:var(--sta)"><b>●</b> <span lang="ko">스테이션</span><span lang="en">Station</span></span>
-      <span style="--c:var(--ahead)"><b>●</b> <span lang="ko">앞섬</span><span lang="en">Ahead</span></span>
-      <span style="--c:var(--late)"><b>●</b> <span lang="ko">늦음</span><span lang="en">Behind</span></span>
-      <span style="--c:var(--hr)"><b>♥</b> <span lang="ko">심박</span><span lang="en">Heart rate</span></span>
-    </div>
-  </div>
-</section>
+<section id="watches"><div class="wrap">
+<h2><span lang="ko">휴대폰은 두고 워치만 차고</span><span lang="en">Leave the phone, wear the watch</span></h2>
+<p class="lede"><span lang="ko">구간이 끝날 때 버튼을 한 번 누르면 다음 구간으로 넘어가요. 워치 앱은 기종별로 차례로 내놓을 예정이에요.</span><span lang="en">Press one button at the end of each segment. Watch apps will come out one platform at a time.</span></p>
+<table class="brands"><tbody><tr><td>Garmin</td><td><span lang="ko">Connect IQ 3.0 이상 손목시계 126개 모델. fēnix, Forerunner, Venu, Instinct 등</span><span lang="en">126 watches on Connect IQ 3.0 or later, including fēnix, Forerunner, Venu and Instinct</span></td></tr><tr><td>Amazfit</td><td><span lang="ko">Zepp OS 2.0 이상. Balance, T-Rex 3 등</span><span lang="en">Zepp OS 2.0 or later, including Balance and T-Rex 3</span></td></tr><tr><td>Apple Watch</td><td><span lang="ko">아이폰 앱과 함께 준비하고 있어요</span><span lang="en">In the works alongside the iPhone app</span></td></tr><tr><td>Galaxy Watch</td><td><span lang="ko">Wear OS. 안드로이드 앱과 이어져요</span><span lang="en">Wear OS, paired with the Android app</span></td></tr></tbody></table>
+<p class="fine"><span lang="ko">이 페이지의 워치 화면은 가민 시뮬레이터에서 찍었어요.</span><span lang="en">Watch screens on this page were captured in the Garmin simulator.</span></p>
+</div></section>
 
-<section>
-  <div class="wrap" style="text-align:center">
-    <h2><span lang="ko">어느 나라 대회든, 내 언어로</span><span lang="en">Any race, in your language</span></h2>
-    <p class="sec-lede" style="margin-inline:auto"><span lang="ko">처음 열면 휴대폰 언어로 시작하고, 언제든 바꿀 수 있어요.</span><span lang="en">Opens in your phone's language. Switch any time.</span></p>
-    <div class="marq" aria-label="한국어, English, 日本語, 简体中文, 繁體中文, Deutsch, Español, Français"><div class="langs" id="langs"><span>레이스 준비</span><span>Race prep</span><span>レース準備</span><span>备赛</span><span>備賽</span><span>Rennvorbereitung</span><span>Preparación</span><span>Préparation</span></div></div>
-  </div>
-</section>
+<section id="scope"><div class="wrap">
+<h2><span lang="ko">첫 버전에 들어가는 기능</span><span lang="en">What’s in the first version</span></h2>
+<div class="scope" id="free">
+<div><h3><span lang="ko">1.0, 모두 무료</span><span lang="en">1.0, all free</span></h3><ul><li><b><span lang="ko">레이스 모드</span><span lang="en">Race Mode</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">구간별 목표와 차이, 늦어지면 진동</span><span lang="en">a target and gap per segment, a buzz when you slip</span></span></li><li><b><span lang="ko">지난 내 기록과 겨루기</span><span lang="en">Race a past result</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">구간마다 그때의 나와 비교</span><span lang="en">compared at every segment</span></span></li><li><b><span lang="ko">기록 분석</span><span lang="en">Analysis</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">시간을 잃은 구간과 다음 연습</span><span lang="en">where time went and what to train</span></span></li><li><b><span lang="ko">기록 사진</span><span lang="en">Photo cards</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">디자인 7개와 투명 스티커</span><span lang="en">7 designs and a clear sticker</span></span></li><li><b><span lang="ko">대회·티켓 알림</span><span lang="en">Race and ticket reminders</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">티켓 오픈 10분 전, 대회 1주 전</span><span lang="en">10 minutes before sales, a week before race day</span></span></li><li><b><span lang="ko">건강 앱 저장</span><span lang="en">Health app export</span></b> &nbsp;<span style="color:var(--sub)"><span lang="ko">애플 건강, 헬스 커넥트</span><span lang="en">Apple Health, Health Connect</span></span></li></ul></div>
+<div class="later"><h3><span lang="ko">그다음 업데이트</span><span lang="en">Next updates</span></h3><ul><li><span lang="ko">친구와 겨루기</span><span lang="en">Racing friends</span></li><li><span lang="ko">친구가 보는 실시간 기록</span><span lang="en">Live splits for friends</span></li><li><span lang="ko">어메이즈핏 기록을 코드로 불러오기</span><span lang="en">Amazfit import by code</span></li><li><span lang="ko">취소표 알림</span><span lang="en">Returned-ticket alerts</span></li></ul></div>
+</div></div></section>
 
-<section class="freeband" id="free">
-  <div class="zero" aria-hidden="true">0</div>
-  <div class="wrap">
-    <h2><span lang="ko">지금은 전부 무료</span><span lang="en">Everything free, right now</span></h2>
-    <p><span lang="ko">구독, 잠긴 기능, 광고 없이 지금 있는 모든 기능을 열어 두었어요. 나중에 더 깊이 파고드는 기능이 생기면, 그건 원하는 사람만 고르는 선택이 될 거예요.</span><span lang="en">No subscription, nothing locked, no ads: every current feature is open. If deeper tools arrive later, they'll be an optional extra for those who want them.</span></p>
-    <div class="plans">
-      <div class="plan free">
-        <div class="ph"><b><span lang="ko">무료</span><span lang="en">Free</span></b><span class="pill2"><span lang="ko">지금 바로</span><span lang="en">Available now</span></span></div>
-        <ul id="planFree"></ul>
-      </div>
-      <div class="plan plus">
-        <div class="ph"><b><span lang="ko">록스메이트 플러스</span><span lang="en">Roxmate Plus</span></b><span class="pill2 soon"><span lang="ko">준비 중</span><span lang="en">In the works</span></span></div>
-        <p class="pd"><span lang="ko">기록이 쌓일수록 더 쓸모 있어지는 새 기능을 모아 둘 예정이에요. 아래는 지금 만들고 있는 후보이고, 바뀔 수 있어요.</span><span lang="en">New tools that get more useful the more you race. These are candidates we're building and may change.</span></p>
-        <ul id="planPlus"></ul>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="faq"><div class="wrap">
+<h2><span lang="ko">자주 묻는 질문</span><span lang="en">Common questions</span></h2>
+<div class="faq"><details><summary><span lang="ko">언제 나와요?</span><span lang="en">When is it out?</span></summary><div class="a"><span lang="ko">구글 플레이에 먼저 올리고, 앱스토어는 그다음이에요. 날짜가 정해지면 첫 페이지 맨 위에 적을게요.</span><span lang="en">Google Play first, then the App Store. We will put the date at the top of the home page once it is set.</span></div></details><details><summary><span lang="ko">돈을 내야 하나요?</span><span lang="en">Does it cost anything?</span></summary><div class="a"><span lang="ko">아니요. 1.0에 들어가는 기능은 모두 무료이고 광고도 없어요. 나중에 유료로 고를 수 있는 기능이 생기면 먼저 알려 드릴게요.</span><span lang="en">No. Everything in 1.0 is free, with no ads. If we add paid extras later, we will tell you first.</span></div></details><details><summary><span lang="ko">휴대폰 없이 워치만 차고 뛸 수 있나요?</span><span lang="en">Can I race with just my watch?</span></summary><div class="a"><span lang="ko">네. 가민은 워치에서 바로 시작하고 끝낼 수 있어요.</span><span lang="en">Yes. On Garmin you can start and finish on the watch alone.</span></div></details><details><summary><span lang="ko">제 워치도 되나요?</span><span lang="en">Will it work on my watch?</span></summary><div class="a"><span lang="ko">가민은 Connect IQ 3.0 이상 손목시계 126개 모델에 맞춰 만들었어요. 어메이즈핏(Zepp OS 2.0 이상), 애플워치, 갤럭시워치 앱도 차례로 내놓을 예정이에요.</span><span lang="en">The Garmin app is built for 126 watches on Connect IQ 3.0 or later. Amazfit (Zepp OS 2.0 or later), Apple Watch and Galaxy Watch apps will follow one at a time.</span></div></details><details><summary><span lang="ko">공식 대회 기록을 불러올 수 있나요?</span><span lang="en">Can it import official race results?</span></summary><div class="a"><span lang="ko">아니요. 공식 기록은 가져오지 않아요. 결과 화면을 보고 구간 시간을 넣거나, 워치 기록 파일을 불러오세요.</span><span lang="en">No. We do not pull official results. Type your splits in from the results page, or import a watch file.</span></div></details></div>
+<div class="more"><a href="faq.html"><span lang="ko">질문 모두 보기</span><span lang="en">All questions</span></a><a href="help.html"><span lang="ko">쓰는 방법 보기</span><span lang="en">How to use it</span></a></div>
+</div></section>
 
-<section id="faq">
-  <div class="wrap">
-    <h2><span lang="ko">자주 묻는 질문</span><span lang="en">Questions</span></h2>
-    <div class="faq" id="faqList"></div>
-  </div>
-</section>
-
-<section id="contact" style="background:var(--bg2)">
-  <div class="wrap about">
-    <div>
-      <h2><span lang="ko">만드는 사람들</span><span lang="en">Who we are</span></h2>
-      <p class="sec-lede"><span lang="ko">직접 레이스를 준비하며 필요한 앱을 만들고 있어요. 한국어로 쓰기 편하고, 세계 어느 대회에서나 통하는 앱이 목표예요. 제휴, 인터뷰, 버그 제보는 메일로 보내 주세요.</span><span lang="en">We train for these races ourselves and are building the app we wanted: easy in Korean, ready for any race in the world. For partnerships, press or bug reports, email us.</span></p>
-    </div>
-    <dl class="info">
-      <dt><span lang="ko">운영사</span><span lang="en">Company</span></dt><dd><span lang="ko">주식회사 브이티지</span><span lang="en">VTG Inc.</span></dd>
-      <dt><span lang="ko">대표</span><span lang="en">CEO</span></dt><dd><span lang="ko">성종훈</span><span lang="en">Jong Hun Sung</span></dd>
-      <dt><span lang="ko">메일</span><span lang="en">Email</span></dt><dd style="overflow-wrap:anywhere"><a href="mailto:alex@roxmate.kr">alex@roxmate.kr</a></dd>
-    </dl>
-  </div>
-</section>
+<section class="contact" id="contact"><div class="wrap">
+<h2><span lang="ko">의견을 보내 주세요</span><span lang="en">Tell us what you need</span></h2>
+<p><span lang="ko">저희도 같은 레이스를 준비하고 있어요. 필요한 기능, 불편한 점, 제휴 이야기 모두 좋아요.</span><span lang="en">We train for the same races. Feature ideas, complaints and partnerships are all welcome.</span></p>
+<a class="mail" href="mailto:alex@roxmate.kr">alex@roxmate.kr</a>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="fl">
-      <a href="privacy.html" lang="ko">개인정보처리방침</a>
-      <a href="privacy-en.html" lang="en">Privacy Policy</a>
-      <a href="privacy.html#delete" lang="ko">계정·데이터 삭제</a>
-      <a href="privacy-en.html#delete" lang="en">Delete account & data</a>
-      <a href="#contact"><span lang="ko">문의</span><span lang="en">Contact</span></a>
-    </div>
-    <p style="margin:0"><span lang="ko">록스메이트는 대회 주최사와 관련 없는 독립 앱이에요. 대회 이름과 상표는 각 소유자의 것이에요.</span><span lang="en">Roxmate is an independent app and is not affiliated with any race organizer. Event names and trademarks belong to their owners.</span></p>
-    <p style="margin:0">© 2026 <span lang="ko">주식회사 브이티지</span><span lang="en">VTG Inc.</span></p>
-  </div>
-</footer>
-
+<footer><div class="wrap">
+<div class="fl"><a href="faq.html"><span lang="ko">자주 묻는 질문</span><span lang="en">FAQ</span></a><a href="help.html"><span lang="ko">도움말</span><span lang="en">Help</span></a><a href="mailto:alex@roxmate.kr"><span lang="ko">메일 문의</span><span lang="en">Email us</span></a><a href="privacy.html" lang="ko">개인정보처리방침</a><a href="privacy-en.html" lang="en">Privacy policy</a><a href="privacy.html#delete" lang="ko">계정·데이터 삭제</a><a href="privacy-en.html#delete" lang="en">Delete account and data</a></div>
+<p><span lang="ko">주식회사 브이티지 · 대표 성종훈</span><span lang="en">VTG Inc. · CEO Jong Hun Sung</span></p>
+<p><span lang="ko">록스메이트는 대회 주최사와 관련이 없어요. 대회 이름과 상표는 각 소유자의 것이에요.</span><span lang="en">Roxmate is not affiliated with any race organizer. Event names and trademarks belong to their owners.</span> © 2026</p>
+</div></footer>
 <script>
 {
-  const root = document.documentElement;
-  const $ = id => document.getElementById(id);
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const both = (ko, en) => `<span lang="ko">${esc(ko)}</span><span lang="en">${esc(en)}</span>`;
-  const L = () => root.dataset.l === 'en' ? 1 : 0;
-  const mmss = s => { s = Math.max(0, Math.round(s)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
-  const hms = s => { s = Math.round(s); const h = Math.floor(s / 3600); return h ? `${h}:${String(Math.floor(s % 3600 / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` : mmss(s); };
-
-  // 앱(src/data/stations.ts)과 같은 기준값: 약 1시간 25분 완주자 기준, 합계 5100초
-  const ST = [['스키에르그','SkiErg','1,000m',285],['슬레드 푸시','Sled push','50m',240],['슬레드 풀','Sled pull','50m',300],['버피 브로드 점프','Burpee broad jump','80m',300],['로잉','Rowing','1,000m',300],['파머스 캐리','Farmers carry','200m',120],['샌드백 런지','Sandbag lunges','100m',300],['월볼','Wall balls','100',360]];
-  const RUN = [280,295,300,300,305,305,310,320];
-  const SEG = [];
-  ST.forEach((s, i) => { SEG.push({k:'r', ko:`달리기 ${i+1}`, en:`Run ${i+1}`, ref:RUN[i]}); SEG.push({k:'s', ko:s[0], en:s[1], d:s[2], ref:s[3]}); });
-  const RZ = 480, REF = SEG.reduce((a, s) => a + s.ref, 0) + RZ;
-  const bars = [];
-
-  // 16구간 띠
-  $('bar').innerHTML = SEG.map((s, i) => `<div class="${s.k}">${s.k === 'r' ? 'R' + (i / 2 + 1) : 'S' + (i + 1) / 2}</div>`).join('');
-  $('stations').innerHTML = ST.map((s, i) => `<span><b>S${i+1}</b>${both(s[0], s[1])} · ${esc(s[2])}${i === 7 ? both('회', ' reps') : ''}</span>`).join('');
-  bars.push(...$('bar').children);
-
-  // 페이스 계산기
-  const goal = $('goal');
-  $('presets').innerHTML = [60, 70, 75, 80, 90, 100, 110].map(m => `<button type="button" data-m="${m}" aria-pressed="false">${hms(m * 60)}</button>`).join('');
-  function plan() {
-    const g = +goal.value * 60, k = g / REF;
-    $('goalOut').textContent = hms(g);
-    for (const b of $('presets').children) b.setAttribute('aria-pressed', String(+b.dataset.m === +goal.value));
-    const t = SEG.map(s => s.ref * k), max = Math.max(...t);
-    const sum = a => a.reduce((x, y) => x + y, 0);
-    const runs = t.filter((_, i) => SEG[i].k === 'r'), stas = t.filter((_, i) => SEG[i].k === 's');
-    $('avgRun').textContent = mmss(sum(runs) / 8) + '/km';
-    $('runTot').textContent = hms(sum(runs));
-    $('staTot').textContent = hms(sum(stas));
-    $('rzTot').textContent = mmss(RZ * k);
-    const row = (nm, c, sec) => `<div class="prow" style="--c:var(${c})"><span class="nm">${esc(nm)}</span><span class="bx"><i style="width:${(sec / max * 100).toFixed(1)}%"></i></span><b>${mmss(sec)}</b></div>`;
-    $('prows').innerHTML = SEG.map((s, i) => row(L() ? s.en : s.ko, s.k === 'r' ? '--run' : '--sta', t[i])).join('') + row(L() ? 'Transitions (total)' : '록스존(이동 합계)', '--muted', RZ * k);
-  }
-  for (const b of $('presets').children) b.addEventListener('click', () => { goal.value = b.dataset.m; plan(); });
-  goal.addEventListener('input', plan);
-
-  // 작은 기능 카드
-  const I = {
-    friends:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14a6 6 0 0 1 3.5 6"/>',
-    health:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
-    vib:'<rect x="8" y="3" width="8" height="18" rx="2"/><path d="M4 8v8"/><path d="M20 8v8"/>',
-    lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'
+  const root = document.documentElement, $ = id => document.getElementById(id);
+  const mmss = s => { s = Math.round(s); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const hms = s => { s = Math.round(s); return s < 3600 ? mmss(s) : Math.floor(s / 3600) + ':' + String(Math.floor(s % 3600 / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+  // 앱(src/data/stations.ts)과 같은 기준값
+  const RUN = [280, 295, 300, 300, 305, 305, 310, 320], STA = [285, 240, 300, 300, 300, 120, 300, 360], RZ = 480;
+  const sum = a => a.reduce((x, y) => x + y, 0), REF = sum(RUN) + sum(STA) + RZ, goal = $('goal');
+  $('presets').innerHTML = [60, 70, 80, 90, 100, 110].map(m => `<button type="button" data-m="${m}">${hms(m * 60)}</button>`).join('');
+  const draw = () => {
+    const g = goal.value * 60, k = g / REF;
+    $('goalOut').textContent = hms(g); goal.setAttribute('aria-valuetext', hms(g));
+    for (const b of $('presets').children) b.setAttribute('aria-pressed', String(b.dataset.m === goal.value));
+    for (const c of document.querySelectorAll('[data-r]')) c.textContent = mmss(RUN[c.dataset.r] * k);
+    for (const c of document.querySelectorAll('[data-s]')) c.textContent = mmss(STA[c.dataset.s] * k);
+    $('runTot').textContent = hms(sum(RUN) * k); $('staTot').textContent = hms(sum(STA) * k); $('rzTot').textContent = mmss(RZ * k);
   };
-  const F = [
-    ['friends','내 기록과 겨루기','Race your own best','레이스 모드에서 지난 내 기록을 상대로 골라요. 구간마다 앞서는지 늦는지 바로 보여요. 친구와 겨루기는 출시 뒤 업데이트로 열려요.','Pick one of your past results as the rival in Race Mode and see at every segment whether you are ahead. Racing friends arrives in an update after launch.'],
-    ['vib','늦어지면 진동','Buzz when you slip','목표보다 늦어지면 휴대폰과 워치가 진동으로 알려 줘요. 화면을 볼 필요가 없어요.','Your phone and watch vibrate when you fall behind, so you never need to look.'],
-    ['health','건강 앱과 연결','Health app sync','구간마다 맞는 운동 종류로 애플 건강과 헬스 커넥트에 저장해요.','Each segment is saved to Apple Health or Health Connect as the right workout type.'],
-    ['lock','내 기록은 내 휴대폰에','Your data stays yours','회원가입이 없고, 기록은 기본적으로 휴대폰 안에만 있어요. 공유할 때만 올라가요.','No sign-up, and records stay on your phone unless you choose to share them.']
-  ];
-  $('feat').innerHTML = F.map(f => `<div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[f[0]]}</svg></div><h4>${both(f[1], f[2])}</h4><p>${both(f[3], f[4])}</p></div>`).join('');
-
-  // 라이브 화면의 16칸
-  $('liveBar').innerHTML = SEG.map((s, i) => `<i class="${i < 9 ? s.k : ''}${i === 9 ? ' s cur' : ''}"></i>`).join('');
-
-  // 워치 4종
-  const ring = (c, p) => `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="#17191F" stroke-width="6"/><circle cx="50" cy="50" r="46" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-dasharray="289" stroke-dashoffset="${(289 * (1 - p)).toFixed(1)}"/></svg>`;
-  const W = [
-    ['var(--run)','Garmin','126','Connect IQ 3.0 이상 손목시계 (fēnix·Forerunner·Venu·Instinct 등)','Connect IQ 3.0+ watches (fēnix, Forerunner, Venu, Instinct and more)','', ring('#00F0FF', .62), '<span>Run 3</span><b>3:12</b><em>~5:21/km</em><i>♥ 152</i>'],
-    ['var(--sta)','Amazfit','OS 2.0+','Zepp OS 2.0 이상 모든 모델 (Balance Ultra·T-Rex 3 포함)','Every Zepp OS 2.0+ model (incl. Balance Ultra, T-Rex 3)','', ring('#FF2BD6', .4), '<span style="color:var(--sta)">Row</span><b>2:47</b><em>-0:20</em><span class="pill">NEXT</span>'],
-    ['var(--ahead)','Apple Watch','watchOS','아이폰 앱과 이어지고 운동을 건강 앱에 저장','Pairs with iPhone, saves workouts to Apple Health','sq', ring('#00F0FF', .7), '<span>Run 6</span><b>4:05</b><em>-0:18</em><i>♥ 164</i>'],
-    ['var(--late)','Galaxy Watch','Wear OS','안드로이드 앱과 이어지고 헬스 커넥트에 저장','Pairs with Android, saves to Health Connect','late', ring('#FF6A00', .85), '<span style="color:var(--late)">Burpee BJ</span><b>6:02</b><em style="color:#fff">+0:13</em><i>♥ 171</i>']
-  ];
-  $('wrow').innerHTML = W.map(w => `<div class="wbox" style="--c:${w[0]}"><div class="face ${w[5]}" aria-hidden="true">${w[6]}<div class="wt">${w[7]}</div></div><h3>${esc(w[1])}</h3><div class="cov">${esc(w[2])}${w[1] === 'Garmin' ? both('개 모델', ' models') : ''}</div><p>${both(w[3], w[4])}</p></div>`).join('');
-
-  // 자주 묻는 질문
-  const Q = [
-    ['정말 전부 무료예요?','Is it really all free?','네. 지금 있는 모든 기능을 구독이나 광고 없이 무료로 쓸 수 있어요. 나중에 록스메이트 플러스 같은 선택 기능이 생기면 미리 알려 드릴게요.','Yes. Every current feature is free, with no subscription and no ads. If optional extras like Roxmate Plus arrive later, we will tell you in advance.'],
-    ['언제 나와요?','When does it launch?','구글 플레이에 먼저 내고, 앱스토어는 그다음이에요. 출시하면 이 페이지에 바로 알릴게요.','Google Play comes first, then the App Store. We will announce it here as soon as it is out.'],
-    ['대회 공식 앱인가요?','Is this the official race app?','아니요. 록스메이트는 대회 주최사와 관련 없는 독립 앱이에요. 공식 대회 기록을 가져오지 않고, 내가 넣거나 레이스 모드로 잰 기록만 써요.','No. Roxmate is an independent app, not affiliated with any race organizer. It does not pull official results; it uses only the times you enter or record in Race Mode.'],
-    ['제 워치도 되나요?','Will it work on my watch?','가민은 Connect IQ 3.0 이상 손목시계 126개 모델, 어메이즈핏은 Zepp OS 2.0 이상 모든 모델, 그리고 애플워치와 갤럭시워치를 지원할 예정이에요.','Garmin Connect IQ 3.0+ watches (126 models), every Amazfit on Zepp OS 2.0+, plus Apple Watch and Galaxy Watch.'],
-    ['회원가입이 필요해요?','Do I need an account?','아니요. 이메일이나 전화번호 없이 바로 써요. 라이브나 친구 기능을 쓸 때만 익명 계정이 자동으로 만들어져요. 라이브와 친구 기능은 출시 뒤 업데이트로 열려요.','No. There is no email or phone sign-up. An anonymous account is created automatically only when you use live or friends, which arrive in an update after launch.'],
-    ['제 기록은 어디에 저장돼요?','Where is my data stored?','기본은 내 휴대폰 안이에요. 친구·전체 공개를 고르거나 라이브를 켤 때만 서버에 올라가요. 자세한 내용은 개인정보처리방침에 있어요.','On your phone by default. It goes to our server only when you share with friends or everyone, or go live. See the privacy policy for details.']
-  ];
-  $('faqList').innerHTML = Q.map(q => `<details><summary>${both(q[0], q[1])}</summary><p>${both(q[2], q[3])}</p></details>`).join('');
-
-  // 첫 화면 레이스 시뮬레이션 (목표 1:20:00, 실제보다 빠르게)
-  const tgt = SEG.map(s => s.ref * 4800 / REF);
-  const VAR = [-.04,.03,-.02,.05,-.03,.06,0,.02,-.01,-.02,.01,.04,.03,.05,-.02,.07];
-  const act = tgt.map((t, i) => t * (1 + VAR[i]));
-  const done = [];
-  let idx = 0, el = 0;
-  const ringC = 276.5, wC = 289;
-  function simDraw() {
-    const s = SEG[idx], l = L(), t = tgt[idx];
-    const before = done.reduce((a, b) => a + b, 0), tBefore = tgt.slice(0, idx).reduce((a, b) => a + b, 0);
-    const d = (before - tBefore) + Math.max(0, el - t);
-    const ahead = d <= 0, dTxt = (ahead ? '-' : '+') + mmss(Math.abs(d));
-    const col = s.k === 'r' ? 'var(--run)' : 'var(--sta)';
-    $('simIdx').textContent = `${idx + 1} / 16`;
-    $('simName').textContent = l ? s.en : s.ko; $('simName').style.color = col;
-    $('simClock').textContent = mmss(el);
-    $('simDelta').textContent = (l ? (ahead ? 'ahead ' : 'behind ') : (ahead ? '앞섬 ' : '늦음 ')) + mmss(Math.abs(d));
-    $('simDelta').style.color = ahead ? 'var(--ahead)' : 'var(--late)';
-    $('simTotal').textContent = (l ? 'Total ' : '전체 ') + hms(before + el);
-    $('simRing').setAttribute('stroke-dashoffset', (ringC * (1 - Math.min(1, el / t))).toFixed(1));
-    const p = SEG[idx - 1], n = SEG[idx + 1];
-    $('simPrevN').textContent = p ? (l ? p.en : p.ko) : (l ? 'Start' : '출발');
-    $('simPrevT').textContent = p ? mmss(done[idx - 1]) : '0:00';
-    $('simPrevT').style.color = p ? (done[idx - 1] <= tgt[idx - 1] ? 'var(--good)' : 'var(--late)') : '';
-    $('simNowN').textContent = (l ? 'Target ' : '목표 ') + mmss(t);
-    $('simNowT').textContent = mmss(el);
-    $('simNextN').textContent = n ? (l ? 'Next: ' + n.en : '다음: ' + n.ko) : (l ? 'Finish' : '결승');
-    $('simNextT').textContent = n ? mmss(tgt[idx + 1]) : '';
-    $('wName').textContent = l ? s.en.replace('Burpee broad jump', 'Burpee BJ').replace('Sandbag lunges', 'Lunges') : s.short || s.ko.replace('버피 브로드 점프', '버피').replace('샌드백 런지', '런지');
-    $('wName').style.color = col;
-    $('wClock').textContent = mmss(el);
-    $('wDelta').textContent = dTxt; $('wDelta').style.color = ahead ? 'var(--ahead)' : '#fff';
-    $('wRing').setAttribute('stroke', ahead ? (s.k === 'r' ? '#00F0FF' : '#FF2BD6') : '#FF6A00');
-    $('wRing').setAttribute('stroke-dashoffset', (wC * (1 - Math.min(1, el / t))).toFixed(1));
-    $('simWatch').style.background = ahead ? '#000' : '#3D0A06';
-    $('wHr').textContent = '♥ ' + Math.round(146 + idx * 1.6 + (s.k === 's' ? 9 : 0) + Math.sin(el / 9) * 3);
-    bars.forEach((b, i) => { b.classList.toggle('on', i === idx); b.classList.toggle('done', i < idx); });
-  }
-  function tick() {
-    el += 7;
-    if (el >= act[idx]) { done[idx] = act[idx]; idx++; el = 0; if (idx >= 16) { idx = 0; done.length = 0; } }
-    simDraw();
-  }
-
-  // 언어
-  const setLang = l => {
-    root.dataset.l = l; root.lang = l;
-    for (const b of document.querySelectorAll('.lang button')) b.setAttribute('aria-pressed', String(b.dataset.set === l));
-    try { localStorage.setItem('rm-lang', l); } catch (e) {}
-    plan(); simDraw();
-  };
-  for (const b of document.querySelectorAll('.lang button')) b.addEventListener('click', () => setLang(b.dataset.set));
-
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { idx = 4; for (let i = 0; i < 4; i++) done[i] = act[i]; el = 150; }
+  goal.addEventListener('input', draw);
+  $('presets').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { goal.value = b.dataset.m; draw(); } });
+  const langs = document.querySelectorAll('.lang button');
+  const setLang = l => { root.dataset.l = root.lang = l; for (const b of langs) b.setAttribute('aria-pressed', String(b.dataset.set === l)); try { localStorage.setItem('rm-lang', l); } catch (e) {} };
+  for (const b of langs) b.addEventListener('click', () => setLang(b.dataset.set));
   setLang(root.dataset.l || 'ko');
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { const simTimer = setInterval(tick, 160); }
-}
-</script>
-<script>
-{
-  const $ = id => document.getElementById(id);
-  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // 위쪽 진행 막대
-  const prog = $('prog');
-  const onScroll = () => { const h = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`; };
-  addEventListener('scroll', onScroll, {passive:true}); onScroll();
-
-  // 메뉴: 지금 보는 구역 표시
-  const links = [...document.querySelectorAll('nav.links a')];
-  const navIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), {rootMargin:'-45% 0px -50% 0px'});
-  for (const a of links) { const t = document.querySelector(a.getAttribute('href')); if (t) navIO.observe(t); }
-
-  // 나타나는 효과
-  const rvEls = document.querySelectorAll('section h2, .sec-lede, .card, .wbox, .facts > div, .pctl, .prows, .faq details, dl.info, .course .bar, .freeband .row div');
-  const rvIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rvIO.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
-  rvEls.forEach((el, i) => { if (calm) return; el.classList.add('rv'); el.style.transitionDelay = `${(i % 4) * 70}ms`; rvIO.observe(el); });
-
-  // 숫자 띠 세어 올라가기
-  const nums = document.querySelectorAll('.facts b');
-  const numIO = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return; numIO.unobserve(e.target);
-    const el = e.target, txt = el.textContent, n = parseInt(txt.replace(/\D/g, ''), 10);
-    if (!n || calm) return;
-    const pre = txt.match(/^\D*/)[0], post = txt.match(/\D*$/)[0], t0 = performance.now();
-    const step = t => { const p = Math.min(1, (t - t0) / 900); el.textContent = pre + Math.round(n * (1 - Math.pow(1 - p, 3))) + post; if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  }), {threshold:.6});
-  nums.forEach(b => numIO.observe(b));
-
-  // 첫 화면 휴대폰·워치가 손가락·마우스를 따라 살짝 기울기
-  const hero = document.querySelector('.hero'), ph = document.querySelector('.stage .phone'), wa = $('simWatch');
-  if (!calm && matchMedia('(pointer:fine)').matches) hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-    ph.style.setProperty('--ry', `${(-8 + x * 14).toFixed(1)}deg`); ph.style.setProperty('--rx', `${(4 - y * 10).toFixed(1)}deg`);
-    wa.style.setProperty('--tx', `${(x * -18).toFixed(1)}px`); wa.style.setProperty('--ty', `${(y * -14).toFixed(1)}px`);
-  });
-
-  // 기능: 스크롤하면 휴대폰 화면이 바뀜
-  const steps = [...document.querySelectorAll('.step')], scrs = [...document.querySelectorAll('#sphone .scr')], dots = [...$('sdots').children];
-  const glow = ['rgba(0,240,255,.2)', 'rgba(255,122,26,.22)', 'rgba(255,45,111,.26)', 'rgba(182,255,0,.16)'];
-  const show = i => {
-    steps.forEach((s, j) => s.classList.toggle('on', j === i));
-    scrs.forEach((s, j) => s.classList.toggle('on', j === i));
-    dots.forEach((d, j) => d.classList.toggle('on', j === i));
-    $('scrolly').querySelector('.sticky').style.setProperty('--sglow', glow[i]);
-  };
-  const stIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) show(+e.target.dataset.s); }), {rootMargin:'-45% 0px -45% 0px'});
-  steps.forEach(s => stIO.observe(s)); show(0);
-  // 좁은 화면: 단계마다 휴대폰을 따로 넣음
-  steps.forEach((s, i) => {
-    const box = document.createElement('div'); box.className = 'inl'; box.setAttribute('aria-hidden', 'true');
-    box.innerHTML = '<div class="phone sm"><div class="screen"><div class="notch"></div></div></div>';
-    const c = scrs[i].cloneNode(true); c.classList.add('on'); c.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
-    box.querySelector('.screen').appendChild(c); s.appendChild(box);
-  });
-  // 라이브 화면 시계
-  let lv = 42 * 60 + 18;
-  if (!calm) setInterval(() => { lv++; const t = `${Math.floor(lv / 60)}:${String(lv % 60).padStart(2, '0')}`; document.querySelectorAll('.scr[data-s="0"] .big-t').forEach(n => n.textContent = t); }, 1000);
-
-
-  // 요금 구역 목록
-  const both2 = (ko, en) => `<span lang="ko">${ko}</span><span lang="en">${en}</span>`;
-  $('planFree').innerHTML = [['레이스 모드와 목표 페이스','Race Mode and target pacing'],['기록 입력과 구간 분석','Results and split analysis'],['예상 완주 시간','Finish-time prediction'],['워치 앱 4종','Watch apps on 4 platforms'],['내 지난 기록과 겨루기','Race your own past results'],['대회·티켓 알림','Race and ticket alerts'],['사진 카드 기본 디자인','Photo card designs'],['8개 언어','8 languages']].map(x => `<li>${both2(x[0], x[1])}</li>`).join('');
-  $('planPlus').innerHTML = [['대회마다 쌓이는 심화 분석과 추세','Deeper analysis and trends across races'],['대회까지 남은 주에 맞춘 훈련 계획','Training plans built around your race date'],['더블스·릴레이 팀 페이싱','Pacing for doubles and relay teams']].map(x => `<li>${both2(x[0], x[1])}</li>`).join('');
-
-  // 카드 빛
-  document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(); c.style.setProperty('--mx', `${e.clientX - r.left}px`); c.style.setProperty('--my', `${e.clientY - r.top}px`); }));
-
-  // 언어 띠: 끊김 없이 돌도록 한 번 더 붙임
-  const lg = $('langs'); if (!calm) lg.innerHTML += lg.innerHTML.replace(/<span>/g, '<span aria-hidden="true">');
-
-  // 계산기 숫자 반짝
-  const go = $('goalOut'), flash = () => { go.classList.remove('flash'); void go.offsetWidth; go.classList.add('flash'); };
-  $('goal').addEventListener('change', flash); $('presets').addEventListener('click', flash);
+  draw();
 }
 </script>
 </body>
