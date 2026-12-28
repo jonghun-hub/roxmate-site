@@ -171,6 +171,7 @@ table{border-collapse:collapse;width:100%}
 .contact .mail{font:800 clamp(36px,6vw,72px)/1.1 var(--num);display:inline-block;margin-top:26px;text-decoration-thickness:3px}
 footer{background:#000;color:var(--sub);font-size:15px;padding:36px 0 48px}
 footer .wrap{display:grid;gap:12px}
+footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vtg i{color:var(--lime)}
 .fl{display:flex;flex-wrap:wrap;gap:0 24px}
 .fl a{min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}
 
