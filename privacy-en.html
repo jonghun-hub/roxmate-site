@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <header class="top">
@@ -50,19 +50,18 @@
       <tr><td data-l="Feature">All</td><td data-l="Stored">Anonymous account ID, time the account was created</td><td data-l="Visible to">Us (to run the service)</td></tr>
       <tr><td data-l="Feature">Live sharing</td><td data-l="Stored">6-character live code, the display name you enter, goal time, segment targets and splits, status, last update</td><td data-l="Visible to">Anyone with the code (people you give it to)</td></tr>
       <tr><td data-l="Feature">Amazfit import</td><td data-l="Stored">Splits uploaded by the watch (same fields as live)</td><td data-l="Visible to">Anyone with the 6-character code</td></tr>
-      <tr><td data-l="Feature">Friends</td><td data-l="Stored">Nickname, friend code, friend requests and connections, block list</td><td data-l="Visible to">Nickname to people who enter your friend code; connections to the people involved</td></tr>
-      <tr><td data-l="Feature">Shared records</td><td data-l="Stored">Records you set to "Friends" or "Everyone" (title, date, splits). "Only me" records are never uploaded</td><td data-l="Visible to">The audience you chose (friends only / all signed-in users); never people you blocked</td></tr>
+      <tr><td data-l="Feature">Friends</td><td data-l="Stored">Nickname, friend code, profile setting (public, friends only or off), friend requests and connections, block list</td><td data-l="Visible to">Nickname: any user who searches for it if your profile is public, or people who enter your friend code if it is friends only. Connections: the people involved</td></tr>
+      <tr><td data-l="Feature">New friend alerts (if on)</td><td data-l="Stored">Push token, device type (Android or iOS), alert language</td><td data-l="Visible to">Us (to send alerts)</td></tr>
+      <tr><td data-l="Feature">Live duels</td><td data-l="Stored">6-character duel code, the nickname you enter and whether to show it, run distance, start time, segment progress</td><td data-l="Visible to">The two people in the duel</td></tr>
+      <tr><td data-l="Feature">Shared records</td><td data-l="Stored">Records you set to "Friends" or "Everyone" (title, date, splits). "Only me" records are never uploaded</td><td data-l="Visible to">The audience you chose (friends only / all app users). If your profile is friends only, even public records are limited to friends; if it is off, no one sees them. Never people you blocked</td></tr>
       <tr><td data-l="Feature">Likes and comments</td><td data-l="Stored">Liked record, comment text (up to 300 characters), time</td><td data-l="Visible to">People who can see that record</td></tr>
       <tr><td data-l="Feature">Reports</td><td data-l="Stored">What was reported (user, record, comment), reason, time</td><td data-l="Visible to">Us</td></tr>
-      <tr><td data-l="Feature">Race and ticket alerts</td><td data-l="Stored">Push token, device type (Android or iOS), races and divisions you follow</td><td data-l="Visible to">Us (to send alerts)</td></tr>
-      <tr><td data-l="Feature">Ticket tips</td><td data-l="Stored">Race, division, time of the tip</td><td data-l="Visible to">Us</td></tr>
-      <tr><td data-l="Feature">Teammate board</td><td data-l="Stored">Post text (up to 140 characters), the KakaoTalk open chat link you enter, race</td><td data-l="Visible to">Any app user, until you close the post</td></tr>
       <tr><td data-l="Feature">Abuse prevention</td><td data-l="Stored">Anonymous account ID, action type (for example friend-code lookup), time</td><td data-l="Visible to">Us only (not readable from the app)</td></tr>
       <tr><td data-l="Feature">Server logs</td><td data-l="Stored">Access logs our hosting provider keeps for security and troubleshooting (IP address, request time)</td><td data-l="Visible to">Us and our hosting provider</td></tr>
     </tbody>
   </table>
   </div>
-  <p>Please don't put your real name or contact details in your live display name, nickname, comments or board posts. Shared records are blocked from carrying fields that could reveal a real name, such as a link to an official results page.</p>
+  <p>Please don't put your real name or contact details in your live display name, nicknames or comments. Shared records are blocked from carrying fields that could reveal a real name, such as a link to an official results page.</p>
 
   <h2 id="device">2. Data that stays on your device</h2>
   <ul>
@@ -78,14 +77,14 @@
   <h2 id="purpose">3. Purposes</h2>
   <ul>
     <li>Providing features such as live sharing, friends, shared records, likes and comments</li>
-    <li>Sending race schedule and ticket alerts</li>
+    <li>Sending new friend request and new friend alerts, if you turn them on. Alerts include the other person’s nickname</li>
     <li>Handling reports, preventing abuse such as spam or brute-force lookups, keeping the service stable</li>
   </ul>
   <p>We do not run ads, behavioral analytics or tracking for targeted advertising.</p>
 
   <h2 id="keep">4. Retention and deletion</h2>
   <ul>
-    <li><b>Live sessions:</b> no longer viewable 24 hours after the last update, then deleted from the server.</li>
+    <li><b>Live sessions and duel rooms:</b> deleted from the server 24 hours after the last update (live) or after creation (duels).</li>
     <li><b>Abuse-prevention events:</b> deleted after 2 days.</li>
     <li><b>Other server data</b> (friends, shared records, comments, alert subscriptions): kept until you delete it or delete your account, which removes it immediately.</li>
     <li><b>Server logs:</b> kept briefly under our hosting provider's policy, then deleted.</li>
@@ -100,7 +99,7 @@
     <tbody>
       <tr><td data-l="Processor">Supabase, Inc.</td><td data-l="Role">Server and database (anonymous accounts, live, friends, shared records, alert subscriptions)</td></tr>
       <tr><td data-l="Processor">GitHub, Inc.</td><td data-l="Role">Hosting this website (access logs such as visitor IP addresses)</td></tr>
-      <tr><td data-l="Processor">Expo (650 Industries, Inc.)</td><td data-l="Role">Push notification delivery (push tokens)</td></tr>
+      <tr><td data-l="Processor">Expo (650 Industries, Inc.)</td><td data-l="Role">Push notification delivery (push tokens and alert text)</td></tr>
       <tr><td data-l="Processor">Apple Inc. · Google LLC</td><td data-l="Role">Delivering push notifications to iPhone and Android devices</td></tr>
     </tbody>
   </table>
@@ -111,13 +110,13 @@
 
   <h2 id="delete">7. Delete your account and data</h2>
   <ul>
-    <li><b>In the app:</b> Records tab → Friends → Delete account removes your anonymous account and everything you uploaded (live sessions, friends, shared records, likes, comments, reports, alert subscriptions) immediately.</li>
-    <li><b>Without the app:</b> email us at the address below with "Delete account" and your friend code. We will delete it without delay (within 10 days at the latest) and confirm.</li>
+    <li><b>In the app:</b> My records → Friends → Manage → “Delete account and server data” removes your anonymous account and everything you uploaded (live sessions, friends, shared records, likes, comments, reports, alert subscriptions) immediately.</li>
+    <li><b>Without the app:</b> email us at the address below with "Delete account", your friend code and nickname. We will delete it without delay (within 10 days at the latest) and confirm. See <a href="delete-account.html">Delete your account</a>.</li>
     <li><b>Records on your phone:</b> deleted when you uninstall the app.</li>
   </ul>
 
   <h2 id="rights">8. Your rights</h2>
-  <p>You can ask at any time to access, correct, delete or stop processing your data. Most of this you can do in the app (edit nickname, change who sees a record, delete records and comments, delete your account); for anything else, email us and we'll act without delay.</p>
+  <p>You can ask at any time to access, correct, delete or stop processing your data. Most of this you can do in the app (edit nickname, change who sees your profile and each record, delete records and comments, delete your account); for anything else, email us and we'll act without delay.</p>
   <p>Roxmate is not directed at children under 14. If we learn that we hold data from a child under 14, we delete it.</p>
 
   <h2>9. Security</h2>
@@ -143,7 +142,7 @@
 
 <footer>
   <div class="wrap">
-    <div class="fl"><a href="index.html">Roxmate home</a><a href="privacy.html" hreflang="ko">개인정보처리방침 (한국어)</a></div>
+    <div class="fl"><a href="index.html">Roxmate home</a><a href="terms.html">Terms of use</a><a href="privacy.html" hreflang="ko">개인정보처리방침 (한국어)</a></div>
     <p style="margin:0">Roxmate is an independent app and is not affiliated with any race organizer. © 2026 VTG, inc.</p>
   </div>
 </footer>

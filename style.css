@@ -160,6 +160,9 @@ table{border-collapse:collapse;width:100%}
 .guide li{counter-increment:n;position:relative;padding:14px 0 14px 48px;border-top:1px solid var(--line)}
 .guide li::before{content:counter(n);position:absolute;left:0;top:11px;font:800 29px/1.1 var(--num);color:var(--lime)}
 .guide p{margin-top:14px;color:var(--sub)}
+.guide ul{margin:14px 0 0;padding:0;list-style:none}
+.guide ul li{counter-increment:none;padding:10px 0 10px 20px}
+.guide ul li::before{content:"";left:2px;top:20px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
 .keys td{border-top:1px solid var(--line);padding:13px 20px 13px 0;vertical-align:top}
 .keys td:first-child{font-weight:700;white-space:nowrap;width:9.5em}
 .keys{margin-top:18px}
