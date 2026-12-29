@@ -46,7 +46,8 @@ p{margin:0;text-wrap:pretty}
 .device{position:absolute;left:-64px;bottom:0;width:250px;background:#000;padding:9px 9px 0;border-radius:36px 36px 0 0;overflow:hidden}
 .device img{border-radius:28px 28px 0 0;width:100%}
 @media(max-width:1100px){.device{left:-30px;width:215px}}
-@media(max-width:860px){.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:36px}.hero .say{padding:44px 0 0}.hero p{font-size:18px;margin-top:22px;max-width:30em}.show{margin:0 -24px;min-height:0;height:112vw;max-height:640px}.device{left:20px;width:min(44vw,220px);padding:7px 7px 0;border-radius:28px 28px 0 0}.device img{border-radius:21px 21px 0 0}}
+/* 휴대폰: 사진 대신 앱 화면이 첫 화면 안에 보이게 (Stitch 시안) */
+@media(max-width:860px){.hero .wide{display:none}.hero>.wrap{grid-template-columns:minmax(0,1fr);gap:28px}.hero .say{padding:28px 0 0}.hero h1{font-size:clamp(44px,14.4vw,84px)}[data-l=en] .hero h1{font-size:clamp(40px,12.4vw,76px)}.hero p{font-size:17px;line-height:1.5;margin-top:16px;max-width:30em}.go{margin-top:20px;min-height:56px}.hero .when{font-size:15px;margin-top:12px}.show{margin:0 -24px;min-height:0;padding:28px 24px 0;background:#000;border-bottom:1px solid var(--line)}.show .race{display:none}.device{position:static;width:min(74vw,320px);margin:0 auto;padding:8px 8px 0;background:#1B1D22;border:1px solid #44474F;border-bottom:0;border-radius:36px 36px 0 0}.device img{border-radius:28px 28px 0 0}}
 
 /* 바탕을 바꾸는 구역 */
 .white{--ink:#000;--sub:#474B40;--line:#CFD3C6;--rule:#000;background:#fff;color:#000;color-scheme:light}
