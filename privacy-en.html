@@ -31,7 +31,7 @@
       <li>Friends, duels, live and ticket alerts create an account ID and use our server only after you agree in the app.</li>
       <li>Your workout records stay on your phone by default. They go to our server only when you share them with friends or everyone, or turn on live sharing.</li>
       <li>Apple Health and Health Connect workouts, your photos, motion data and location coordinates are handled on your device and never sent to our server.</li>
-      <li>If something goes wrong while you use the app, an error report is sent to us automatically. We use it only to fix errors, and it is deleted after 30 days.</li>
+      <li>Error reports are sent only if you choose to send them. We use them only to fix errors and they are deleted after 30 days. You can turn them off at any time.</li>
       <li>No ads. We do not sell your data or give it to anyone for advertising.</li>
       <li>Deleting your account in the app removes everything you uploaded, immediately.</li>
     </ul>
@@ -44,7 +44,7 @@
   <p>VTG, inc. (주식회사 브이티지, "we") operates Roxmate (the "app") and publishes this policy under Korea's Personal Information Protection Act and other applicable laws.</p>
 
   <h2 id="items">1. Data we process</h2>
-  <p>The first time you use a server feature (friends, duels, live, ticket alerts and so on), the app asks for your consent and then creates an <b>anonymous account</b> with no email or password. This random account ID is used to tell the data below apart. If you don’t agree, everything you use on your own still works. If you never use a server feature, only the <b>error reports</b> below are processed.</p>
+  <p>The first time you use a server feature (friends, duels, live, ticket alerts and so on), the app asks for your consent and then creates an <b>anonymous account</b> with no email or password. This random account ID is used to tell the data below apart. If you don’t agree, everything you use on your own still works. If you never use a server feature and don’t send error reports, the only thing left is the server access log made when the app loads its settings.</p>
   <div class="tbl">
   <table class="stack">
     <thead><tr><th>Feature</th><th>Stored on our server</th><th>Who can see it</th></tr></thead>
@@ -62,13 +62,13 @@
       <tr><td data-l="Feature">Reports</td><td data-l="Stored">What was reported (user, record, comment), reason, time</td><td data-l="Visible to">Us</td></tr>
       <tr><td data-l="Feature">Abuse prevention</td><td data-l="Stored">Anonymous account ID, action type (for example friend-code lookup), time</td><td data-l="Visible to">Us only (not readable from the app)</td></tr>
       <tr><td data-l="Feature">Server logs</td><td data-l="Stored">Access logs our hosting provider keeps for security and troubleshooting (IP address, request time)</td><td data-l="Visible to">Us and our hosting provider</td></tr>
-      <tr><td data-l="Feature">Error reports</td><td data-l="Stored">What went wrong, addresses and results of the network calls just before, app version, device model, operating system, memory and storage. If the app closes suddenly, this can include time zone, language and a random number created for each install</td><td data-l="Visible to">Us and our error-reporting provider (Sentry)</td></tr>
+      <tr><td data-l="Feature">Error reports (if you choose to send them)</td><td data-l="Stored">What went wrong, addresses and results of the network calls just before, app version, device model, operating system, memory and storage. If the app closes suddenly, this can include time zone, language and a random number created for each install</td><td data-l="Visible to">Us and our error-reporting provider (Sentry)</td></tr>
     </tbody>
   </table>
   </div>
   <p>Please don't put your real name or contact details in your live display name, nicknames or comments. Shared records are blocked from carrying fields that could reveal a real name, such as a link to an official results page, and heart rate and calories are left out.</p>
   <p>Location, workout records and names are removed from error reports before they are sent, but traces may remain in the error text.</p>
-  <p>We tell you about error reports when you first open the app, and they are sent automatically once you agree to the <a href="terms.html#errors">terms of use</a>. We process them because we need them to fix the app and keep it stable under our agreement with you (Article 15(1)4 of Korea’s Personal Information Protection Act). There is no setting to turn them off.</p>
+  <p>We ask about error reports when you first open the app, and one is sent automatically when an error happens only if you agreed. Nothing is sent before you answer or after you decline. The app works the same either way, and you can change your choice at any time in Account settings. We don’t accept error reports from children under 14, so please choose not to send them.</p>
 
   <h2 id="device">2. Data that stays on your device</h2>
   <ul>
@@ -128,12 +128,12 @@
       <tr><td data-l="Recipient and contact">Expo (650 Industries, Inc.)<br><a href="https://expo.dev/contact">expo.dev/contact</a></td><td data-l="Country">US</td><td data-l="Data">Push token, alert text</td><td data-l="Purpose">Delivering alerts</td><td data-l="When">When alerts are on and sent</td><td data-l="Kept for">As long as delivery needs, under its policy</td></tr>
       <tr><td data-l="Recipient and contact">Apple Inc.<br><a href="https://www.apple.com/legal/privacy/contact/">Privacy contact</a></td><td data-l="Country">US and others</td><td data-l="Data">Push token, alert text</td><td data-l="Purpose">Delivering alerts to iPhone</td><td data-l="When">When an alert is sent</td><td data-l="Kept for">As long as delivery needs, under its policy</td></tr>
       <tr><td data-l="Recipient and contact">Google LLC<br><a href="https://policies.google.com/privacy">Privacy policy</a></td><td data-l="Country">US and others</td><td data-l="Data">Push token, alert text. IP address of visitors to this website (fonts)</td><td data-l="Purpose">Delivering alerts to Android, website fonts</td><td data-l="When">When an alert is sent or this website is opened</td><td data-l="Kept for">As long as delivery needs, under its policy</td></tr>
-      <tr><td data-l="Recipient and contact">Functional Software, Inc. (Sentry)<br>compliance@sentry.io</td><td data-l="Country">US</td><td data-l="Data">Error reports in section 1</td><td data-l="Purpose">Finding and fixing app errors</td><td data-l="When">When an error happens</td><td data-l="Kept for">30 days</td></tr>
+      <tr><td data-l="Recipient and contact">Functional Software, Inc. (Sentry)<br>compliance@sentry.io</td><td data-l="Country">US</td><td data-l="Data">Error reports in section 1</td><td data-l="Purpose">Finding and fixing app errors</td><td data-l="When">When an error happens, if you chose to send reports</td><td data-l="Kept for">30 days</td></tr>
       <tr><td data-l="Recipient and contact">GitHub, Inc.<br><a href="https://support.github.com/contact/privacy">Privacy contact</a></td><td data-l="Country">US and others</td><td data-l="Data">Access logs of visitors to this website, such as IP address</td><td data-l="Purpose">Hosting this website</td><td data-l="When">When this website is opened</td><td data-l="Kept for">Under its policy</td></tr>
     </tbody>
   </table>
   </div>
-  <p><b>If you’d rather not:</b> don’t agree to the server features or delete your account, and turn alerts off. Race Mode, records, target pacing and everything else you use on your own still work. Error reports are sent automatically while you use the app, so if you don’t want them, delete the app and nothing more is sent. You can also <a href="mailto:alex@roxmate.kr">email us</a> to stop processing or delete them (section 8).</p>
+  <p><b>If you’d rather not:</b> don’t agree to the server features or delete your account, choose not to send error reports or turn them off in Account settings, and turn alerts off. Race Mode, records, target pacing and everything else you use on your own still work.</p>
 
   <h2 id="delete">7. Delete your account and data</h2>
   <ul>
@@ -167,7 +167,7 @@
 
   <h2>11. Changes</h2>
   <p>We'll announce changes on this page and in the app 7 days before they take effect, or 30 days before for significant changes that affect you negatively. If the Korean and English versions differ, the Korean version prevails.</p>
-  <p><b>What changed this time:</b> we describe location use in outdoor duels, automatic error reports and Sentry, and race and ticket alerts in detail, and we ask for consent before any server feature. Location use and error reports are already in the test builds we have shared.</p>
+  <p><b>What changed this time:</b> we describe location use in outdoor duels, error reports and Sentry, and race and ticket alerts in detail, and we ask for consent before any server feature or error report. Location use and error reports are already in the test builds we have shared.</p>
   <p class="meta">This website uses no cookies or analytics. Only your language choice is stored in your browser. Fonts come from Google’s servers, so Google receives visitors’ IP addresses. The app does not collect advertising identifiers.</p>
 </main>
 
