@@ -126,6 +126,10 @@ table{border-collapse:collapse;width:100%}
 .brands td:first-child{font-weight:700;font-size:21px;color:var(--ink);white-space:nowrap;width:10em}
 @media(max-width:600px){.brands tr{display:block;border-top:1px solid var(--line);padding:14px 0}.brands td{display:block;border:0;padding:0}}
 
+/* 아직 나오지 않은 워치 앱 표시 */
+.soon{display:inline-block;margin-left:10px;padding:3px 9px;border-radius:99px;background:#332600;color:#FFB800;font:600 14px/1.4 var(--kr);letter-spacing:0;white-space:nowrap;vertical-align:middle}
+@media(min-width:601px){.brands td:first-child{width:14em}}
+
 /* 되는 것, 아직인 것 */
 .scope{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:72px;margin-top:40px}
 .scope ul{margin:0;padding:0;list-style:none;border-top:3px solid var(--rule)}
