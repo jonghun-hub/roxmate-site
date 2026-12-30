@@ -171,6 +171,9 @@ table{border-collapse:collapse;width:100%}
 .keys td{border-top:1px solid var(--line);padding:13px 20px 13px 0;vertical-align:top}
 .keys td:first-child{font-weight:700;white-space:nowrap;width:9.5em}
 .keys{margin-top:18px}
+.guide .a h3{margin:32px 0 0;color:var(--ink)}.guide .a h3+p{margin-top:6px}
+.models td{overflow-wrap:anywhere}.models td:first-child{color:var(--ink);width:7.5em}
+@media(max-width:600px){.models td{padding-right:0}.models td:first-child{width:6.6em;padding-right:10px}}
 
 .contact{background:var(--lime);color:#000}
 .contact.plain{background:#000;color:var(--ink);padding-top:0}.contact.plain .mail{color:var(--lime)}.contact.plain :focus-visible{outline-color:var(--lime)}
