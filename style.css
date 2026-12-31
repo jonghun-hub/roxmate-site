@@ -212,8 +212,12 @@ footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vt
 /* 휴대폰: 첫 페이지를 짧게 */
 @media(max-width:760px){.site main>section{padding:56px 0}.pair{gap:16px;margin-top:28px}.pair h3{font-size:19px;margin-top:16px}.pair p{font-size:16px;line-height:1.55}.duel figure{display:none}.splits td{padding:7px 0}.cards,.wrow,.sheet{margin-top:32px}}
 .ask{margin:0 0 56px;border-top:1px solid var(--line);padding-top:20px}
-/* 첫 화면 맨 위 무료 안내 */
-.hero .free{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 22px;font-size:18px;line-height:1.4}
-.free b{background:#000;color:#AAFF00;padding:7px 14px;border-radius:6px}.free em{font-style:normal;font-weight:600}
-@media(max-width:860px){.hero .free{margin:0 0 14px;font-size:16px}.free b{padding:5px 11px}.hero .say{padding-top:22px}}
-.free .plan0{flex-basis:100%;font-weight:600}
+/* 첫 화면 맨 위 무료 안내: 검정 바탕에 큰 라임 글자 */
+.free{background:#000}
+.free .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding-top:2px;padding-bottom:18px}
+.free b{display:block;font:800 italic clamp(88px,10vw,128px)/.86 var(--num);letter-spacing:-.025em;color:var(--lime);white-space:nowrap;margin-left:-.03em}
+.free small{display:block;font-size:21px;font-weight:600;line-height:1.3;margin-top:10px}
+.free .soon{margin:0 0 4px;flex:none;font-size:16px}
+@media(min-width:861px){.hero .say{padding:36px 0 48px}.hero h1{font-size:clamp(50px,7.2vw,92px)}[data-l=en] .hero h1{font-size:clamp(46px,6.4vw,82px)}.hero .say>p{margin-top:20px}.hero .go{margin-top:24px}}
+@media(max-width:860px){.free .wrap{padding-top:2px;padding-bottom:16px}.free b{font-size:clamp(64px,23.5vw,130px)}.free small{font-size:17px;margin-top:6px}.free .soon{font-size:14px;margin-bottom:2px}.free .wrap{gap:8px}}
+@media(max-width:360px){.free b{font-size:66px}.free .soon{font-size:13px;padding:3px 7px}}
