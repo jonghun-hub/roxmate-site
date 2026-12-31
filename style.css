@@ -211,3 +211,4 @@ footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vt
 .page h1 .soon{font-size:18px;margin-left:16px;letter-spacing:0}.page .lede+.lede{margin-top:8px}
 /* 휴대폰: 첫 페이지를 짧게 */
 @media(max-width:760px){.site main>section{padding:56px 0}.pair{gap:16px;margin-top:28px}.pair h3{font-size:19px;margin-top:16px}.pair p{font-size:16px;line-height:1.55}.duel figure{display:none}.splits td{padding:7px 0}.cards,.wrow,.sheet{margin-top:32px}}
+.ask{margin:0 0 56px;border-top:1px solid var(--line);padding-top:20px}
