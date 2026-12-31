@@ -20,8 +20,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css?v=8">
 <script>
-// 언어: 기본은 영어, KO를 직접 누른 사람만 한국어
-(function(){var d=document.documentElement,l;try{l=localStorage.getItem('rm-lang-pick')}catch(e){}if(/[?&]l=ko(&|$)/.test(location.search))l='ko';if(l==='ko'){d.dataset.l=d.lang=l;document.title=d.dataset.ko}})();
+// 언어: ?l= 주소, 직접 고른 언어, 기기 언어(한국어면 한국어) 순서. 나머지는 영어
+(function(){var d=document.documentElement,l,q=/[?&]l=(ko|en)(&|$)/.exec(location.search);try{l=localStorage.getItem('rm-lang-pick')}catch(e){}if(q)l=q[1];if(!l&&/^ko\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''))l='ko';if(l==='ko'){d.dataset.l=d.lang=l;document.title=d.dataset.ko}})();
 </script>
 </head>
 <body class="site">
