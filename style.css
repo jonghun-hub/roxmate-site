@@ -23,10 +23,8 @@ p{margin:0;text-wrap:pretty}
 .links{display:flex;gap:4px;margin-left:auto;font-size:16px;font-weight:600}
 .links a{text-decoration:none;padding:10px 12px;white-space:nowrap}
 .links a:hover,.links a[aria-current]{color:var(--lime)}
-.lang{display:flex;font-size:15px;color:var(--sub)}
-.lang button{all:unset;cursor:pointer;min-width:40px;min-height:44px;text-align:center;box-sizing:border-box}
-.lang button[aria-pressed=true]{font-weight:700;color:var(--lime)}
-.lang button:focus-visible{outline:3px solid var(--lime)}
+.lang{appearance:none;-webkit-appearance:none;border:1px solid #44474F;border-radius:6px;min-height:44px;padding:0 32px 0 12px;font:600 15px/1.2 var(--kr);color:var(--ink);cursor:pointer;background:#000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='7'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23AAFF00' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center}
+.lang:hover{border-color:var(--lime)}
 @media(max-width:760px){.site .top .wrap{height:auto;flex-wrap:wrap;gap:0;padding-top:6px}.site .lang{margin-left:auto}.site .links{order:3;width:calc(100% + 24px);margin:0 -12px;justify-content:space-between}.links a{padding:9px 12px 12px}html{scroll-padding-top:110px}}
 @media(max-width:360px){.links{font-size:15px}.links a{padding-inline:9px}}
 
@@ -221,3 +219,12 @@ footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vt
 @media(min-width:861px){.hero .say{padding:36px 0 48px}.hero h1{font-size:clamp(50px,7.2vw,92px)}[data-l=en] .hero h1{font-size:clamp(46px,6.4vw,82px)}.hero .say>p{margin-top:20px}.hero .go{margin-top:24px}}
 @media(max-width:860px){.free .wrap{padding-top:2px;padding-bottom:16px}.free b{font-size:clamp(64px,23.5vw,130px)}.free small{font-size:17px;margin-top:6px}.free .soon{font-size:14px;margin-bottom:2px}.free .wrap{gap:8px}}
 @media(max-width:360px){.free b{font-size:66px}.free .soon{font-size:13px;padding:3px 7px}}
+
+/* 언어 여덟 가지. 한국어와 영어 말고는 lang.js 가 글을 바꿔 넣는다 */
+:root:not([data-x]) .only-x{display:none}
+:root[data-wait] body{visibility:hidden}
+:root:lang(ja){--kr:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic UI','Noto Sans JP','Noto Sans CJK JP',sans-serif;--num:'Barlow Condensed',var(--kr)}
+:root:lang(zh-Hans){--kr:'PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif;--num:'Barlow Condensed',var(--kr)}
+:root:lang(zh-Hant){--kr:'PingFang TC','Microsoft JhengHei','Noto Sans TC','Noto Sans CJK TC',sans-serif;--num:'Barlow Condensed',var(--kr)}
+:root:is(:lang(ja),:lang(zh)) body{word-break:normal;line-break:strict}
+:root:is(:lang(ja),:lang(zh)) :is(h1,h2,h2.big,h3,.read strong){letter-spacing:-.01em}
