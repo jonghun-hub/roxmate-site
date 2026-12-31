@@ -18,17 +18,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=8">
-<script>
-// 언어: ?l= 주소, 직접 고른 언어, 기기 언어(한국어면 한국어) 순서. 나머지는 영어
-(function(){var d=document.documentElement,l,q=/[?&]l=(ko|en)(&|$)/.exec(location.search);try{l=localStorage.getItem('rm-lang-pick')}catch(e){}if(q)l=q[1];if(!l&&/^ko\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''))l='ko';if(l==='ko'){d.dataset.l=d.lang=l;document.title=d.dataset.ko}})();
-</script>
+<link rel="stylesheet" href="style.css?v=19">
+<script src="lang.js?v=1"></script>
 </head>
 <body class="site">
 <header class="top"><div class="wrap">
 <a class="brand" href="./"><img src="icon.png" alt="" width="32" height="32"><span lang="ko">록스메이트</span><span lang="en">Roxmate</span></a>
 <nav class="links" aria-label="Menu"><a href="./#features"><span lang="ko">기능</span><span lang="en">Features</span></a><a href="./#watches"><span lang="ko">워치</span><span lang="en">Watches</span></a><a href="download.html"><span lang="ko">다운로드</span><span lang="en">Download</span></a><a href="faq.html" aria-current="page">FAQ</a><a href="help.html"><span lang="ko">도움말</span><span lang="en">Help</span></a></nav>
-<div class="lang" role="group" aria-label="Language"><button type="button" data-set="en">EN</button><button type="button" data-set="ko">KO</button></div>
+<select class="lang" aria-label="Language"><option value="ko">한국어</option><option value="en">English</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="de" lang="de">Deutsch</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option></select>
 </div></header>
 <main id="top"><div class="page"><div class="wrap">
 <h1><span lang="ko">자주 묻는 질문</span><span lang="en">Frequently asked questions</span></h1>
@@ -48,15 +45,5 @@
 <p><span lang="ko">주식회사 브이티지, 대표 성종훈</span><span lang="en">VTG, inc. CEO Jong Hun Sung</span><br><span lang="ko">사업자등록번호 463-86-01145</span><span lang="en">Business registration no. 463-86-01145</span><br><span lang="ko">서울특별시 강남구 언주로94길 5, 3층(역삼동)</span><span lang="en">3F, 5 Eonju-ro 94-gil, Gangnam-gu, Seoul 06147, Republic of Korea</span></p>
 <p><span lang="ko">록스메이트는 대회 주최사와 관련이 없어요. 대회 이름과 상표는 각 소유자의 것이에요.</span><span lang="en">Roxmate is not affiliated with any race organizer. Event names and trademarks belong to their owners.</span> © 2026</p>
 </div></footer>
-<script>
-{
-  const root = document.documentElement;
-  const langs = document.querySelectorAll('.lang button');
-  const enTitle = document.querySelector('meta[property="og:title"]').content;
-  const setLang = l => { root.dataset.l = root.lang = l; document.title = l === 'ko' ? root.dataset.ko : enTitle; for (const b of langs) b.setAttribute('aria-pressed', String(b.dataset.set === l)); };
-  for (const b of langs) b.addEventListener('click', () => { setLang(b.dataset.set); try { localStorage.setItem('rm-lang-pick', b.dataset.set); } catch (e) {} });
-  setLang(root.dataset.l || 'en');
-}
-</script>
 </body>
 </html>
