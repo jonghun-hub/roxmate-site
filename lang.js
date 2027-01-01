@@ -3,7 +3,7 @@
    영어 글을 고치면 여섯 파일의 같은 줄도 함께 고칠 것. 못 찾은 글은 영어로 보인다.
    파일을 고치면 아래 VER 와 HTML 의 lang.js?v= 숫자를 올린다. */
 (function () {
-  var VER = 3, IDS = ['ko', 'en', 'ja', 'zh-Hans', 'zh-Hant', 'de', 'es', 'fr'];
+  var VER = 4, IDS = ['ko', 'en', 'ja', 'zh-Hans', 'zh-Hant', 'de', 'es', 'fr'];
   var root = document.documentElement, dicts = {}, waiting = {}, subs = [], nodes = null, cur = 'en', first = true;
 
   // 앱(src/i18n/index.ts)과 같은 규칙. 모르는 언어면 빈 값
