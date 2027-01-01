@@ -304,6 +304,8 @@ rmLang.add("zh-Hant",{
 "The email address you sent to join the app test. It is kept apart from your account, so email us and we will delete it.": "申請參加 App 測試時寄來的電子郵件地址。它和帳號分開保存，寄信告訴我們就會刪除。",
 "Workouts saved to Apple Health, Health Connect or Garmin Connect. Delete them in those apps.": "儲存到 Apple 健康、Health Connect 或 Garmin Connect 的運動。請在那些 App 裡刪除。",
 "Error reports already sent are deleted after 30 days. We leave out names and account IDs, so it is hard to tell whose they are.": "已傳送的錯誤報告會在 30 天後自動刪除。裡面沒有名字和帳號編號，所以很難知道是誰的。",
+"A photo you showed to friends. A friend who already opened it may be able to open it for up to about an hour.": "你向好友公開過的照片。已經開啟過的好友，最長約 1 小時內可能仍能開啟。",
+"Alert delivery and app update check records held by Expo, Apple and Google. They are deleted after the period each company sets.": "Expo、Apple 和 Google 保留的通知傳送記錄和 App 更新檢查記錄。會在各公司規定的期限後刪除。",
 "Abuse-prevention counts are deleted after 2 days, and server access logs after a short period.": "為防止濫用而統計的次數記錄在 2 天後自動刪除，伺服器連線記錄在較短時間後自動刪除。",
 "Roxmate - workout tracker": "Roxmate - 運動記錄",
 "Download - Roxmate": "下載 - Roxmate",

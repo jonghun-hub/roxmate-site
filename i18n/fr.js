@@ -304,6 +304,8 @@ rmLang.add("fr",{
 "The email address you sent to join the app test. It is kept apart from your account, so email us and we will delete it.": "L'adresse e-mail envoyée pour participer au test de l'app. Elle est gardée à part de ton compte : écris-nous et on la supprimera.",
 "Workouts saved to Apple Health, Health Connect or Garmin Connect. Delete them in those apps.": "Les séances enregistrées dans Apple Santé, Health Connect ou Garmin Connect. Supprime-les dans ces apps.",
 "Error reports already sent are deleted after 30 days. We leave out names and account IDs, so it is hard to tell whose they are.": "Les rapports d'erreur déjà envoyés sont supprimés après 30 jours. Ils ne contiennent ni nom ni identifiant de compte, il est donc difficile de savoir à qui ils appartiennent.",
+"A photo you showed to friends. A friend who already opened it may be able to open it for up to about an hour.": "Une photo que tu as montrée à tes amis. Un ami qui l'a déjà ouverte peut encore l'ouvrir pendant une heure environ au maximum.",
+"Alert delivery and app update check records held by Expo, Apple and Google. They are deleted after the period each company sets.": "Les journaux d'envoi des alertes et de recherche de mises à jour de l'app conservés par Expo, Apple et Google. Ils sont supprimés après le délai fixé par chaque entreprise.",
 "Abuse-prevention counts are deleted after 2 days, and server access logs after a short period.": "Les compteurs contre les abus sont supprimés après 2 jours, et les journaux d'accès au serveur après une courte période.",
 "Roxmate - workout tracker": "Roxmate - suivi d'entraînement",
 "Download - Roxmate": "Télécharger - Roxmate",
