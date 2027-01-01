@@ -228,3 +228,7 @@ footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vt
 :root:lang(zh-Hant){--kr:'PingFang TC','Microsoft JhengHei','Noto Sans TC','Noto Sans CJK TC',sans-serif;--num:'Barlow Condensed',var(--kr)}
 :root:is(:lang(ja),:lang(zh)) body{word-break:normal;line-break:strict}
 :root:is(:lang(ja),:lang(zh)) :is(h1,h2,h2.big,h3,.read strong){letter-spacing:-.01em}
+.soon.out{background:#1B3300;color:var(--lime)}
+.site a.get{display:inline-flex;align-items:center;min-height:52px;padding:8px 24px;line-height:1.35;margin-top:18px;background:var(--lime);color:#000;font-weight:700;font-size:17px;text-decoration:none;border-radius:6px}
+[data-l=ko] a.only-en.get{display:none}
+@media(max-width:430px){[data-l=en] .free .soon{white-space:normal;text-align:center;max-width:6.6em;border-radius:14px}}
