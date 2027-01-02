@@ -1,6 +1,6 @@
 rmLang.add("ja",{
-"Every km,<br>timed and<br>saved": "1kmごとに<br>自分の記録が<br>残る",
-"Pick a distance on your Garmin watch, from 1 km to a full marathon, and every km is timed for you. On days you add wall balls or rowing, every segment shows how many seconds you are ahead of or behind your target.": "Garminウォッチで1kmからフルマラソンまで距離を選んで走ると、1kmごとのタイムが自動で記録されます。ウォールボールやローイングを組み合わせる日は、区間ごとに目標より何秒速いか遅いかがわかります。",
+"Pick your<br>distance.<br>Just run.": "今日走る<br>距離を<br>選ぶだけ",
+"Choose 1 km to a full marathon. Your Garmin watch times every km and ends the run at your distance. Adding wall balls or rowing? Switch to HYBRID and see how many seconds you are ahead of or behind your target at every segment.": "1kmからフルマラソンまで距離を選んで走ると、Garminウォッチが1kmごとに記録し、その距離で自動的に終わります。ウォールボールやローイングを入れる日はHYBRIDを選ぶと、区間ごとに目標より何秒速いか遅いかがわかります。",
 "Get the Garmin app": "Garminアプリを入手",
 "The phone app is on its way. Android first, then iPhone.": "スマホアプリは準備中です。Android版が先、iPhone版はその次です。",
 "Garmin RUN screen: 2.31 of 5 km, 12:01, pace 5:12 per km, heart rate 148": "GarminのRUN画面。5kmのうち2.31km、12分01秒、ペース5分12秒/km、心拍148",
