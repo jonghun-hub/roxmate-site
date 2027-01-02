@@ -237,11 +237,11 @@ footer .vtg{color:#fff}footer .vtg b{font-weight:700;margin-right:6px}footer .vt
 #result-images{margin-top:72px}.cards.four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px}
 @media(max-width:760px){.chal{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:40px;padding-top:28px}.chal h3,h3.sub{font-size:22px}#result-images{margin-top:48px}}@media(max-width:700px){.cards.four img{width:52%}}
 
-/* 첫 화면의 가민 RUN 화면과 RUN, HYBRID 소개 */
-.face{position:absolute;left:-90px;bottom:44px;width:330px}
-.face img{width:100%;border-radius:50%;border:14px solid #1B1D22;background:#000;box-shadow:0 0 0 2px #44474F}
-@media(max-width:1100px){.face{left:-40px;width:270px}}
-@media(max-width:860px){.face{position:static;width:min(66vw,290px);margin:0 auto;padding-bottom:28px}.face img{border-width:9px}}
+/* 첫 화면의 순위표와 RUN, HYBRID 소개 */
+.rank{position:absolute;left:-60px;bottom:48px;width:430px;background:#101210;border:1px solid #44474F;border-radius:20px;padding:22px 20px 18px;color:var(--ink)}
+.rank caption .soon{margin-left:8px}.hero .rank .fine{font-size:14px;margin-top:10px}.hero .when{max-width:27em}
+@media(max-width:1100px){.rank{left:-24px;width:360px}}
+@media(max-width:860px){.show{padding-bottom:28px}.rank{position:static;width:100%;max-width:460px;margin:0 auto}}
 .modes h3{margin:0 0 20px}.modes ul{margin:20px 0 0;padding-left:1.2em;color:var(--sub)}.modes li{margin-top:8px}
 .wrow.four{grid-template-columns:repeat(4,minmax(0,220px))}
 @media(max-width:760px){.wrow.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}.pair.modes{grid-template-columns:minmax(0,1fr);gap:44px}.modes h3{margin-bottom:12px}}
