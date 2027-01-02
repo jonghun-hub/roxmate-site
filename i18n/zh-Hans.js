@@ -1,6 +1,6 @@
 rmLang.add("zh-Hans",{
-"Every km,<br>timed and<br>saved": "每一公里<br>都留下<br>你的成绩",
-"Pick a distance on your Garmin watch, from 1 km to a full marathon, and every km is timed for you. On days you add wall balls or rowing, every segment shows how many seconds you are ahead of or behind your target.": "在 Garmin 手表上选好距离，从 1 公里到全程马拉松，跑起来每公里都会自动计时。加入墙球或划船的日子，每个分段都会显示比目标快了还是慢了几秒。",
+"Pick your<br>distance.<br>Just run.": "选好今天<br>要跑的距离<br>就出发",
+"Choose 1 km to a full marathon. Your Garmin watch times every km and ends the run at your distance. Adding wall balls or rowing? Switch to HYBRID and see how many seconds you are ahead of or behind your target at every segment.": "从 1 公里到全程马拉松，选好距离开跑，Garmin 手表每公里自动计时，跑到该距离自动结束。加入墙球或划船的日子选 HYBRID，每个分段都能看到比目标快了还是慢了几秒。",
 "Get the Garmin app": "获取 Garmin 应用",
 "The phone app is on its way. Android first, then iPhone.": "手机应用正在准备中。先上安卓，再上 iPhone。",
 "Garmin RUN screen: 2.31 of 5 km, 12:01, pace 5:12 per km, heart rate 148": "Garmin 的 RUN 画面。5 公里已跑 2.31 公里，12 分 01 秒，配速每公里 5 分 12 秒，心率 148",

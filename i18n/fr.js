@@ -1,6 +1,6 @@
 rmLang.add("fr",{
-"Every km,<br>timed and<br>saved": "Chaque km<br>chronométré,<br>enregistré",
-"Pick a distance on your Garmin watch, from 1 km to a full marathon, and every km is timed for you. On days you add wall balls or rowing, every segment shows how many seconds you are ahead of or behind your target.": "Choisis une distance sur ta montre Garmin, de 1 km au marathon, et chaque km est chronométré automatiquement. Les jours où tu ajoutes des wall balls ou du rameur, chaque segment t'indique combien de secondes tu as d'avance ou de retard sur ton objectif.",
+"Pick your<br>distance.<br>Just run.": "Choisis ta<br>distance<br>et cours",
+"Choose 1 km to a full marathon. Your Garmin watch times every km and ends the run at your distance. Adding wall balls or rowing? Switch to HYBRID and see how many seconds you are ahead of or behind your target at every segment.": "Choisis de 1 km au marathon. Ta montre Garmin chronomètre chaque km et arrête la course à ta distance. Tu ajoutes des wall balls ou du rameur ? Avec HYBRID, chaque segment indique combien de secondes tu as d'avance ou de retard sur ton objectif.",
 "Get the Garmin app": "Obtenir l'app Garmin",
 "The phone app is on its way. Android first, then iPhone.": "L'app pour téléphone arrive. D'abord Android, puis iPhone.",
 "Garmin RUN screen: 2.31 of 5 km, 12:01, pace 5:12 per km, heart rate 148": "Écran RUN sur Garmin : 2,31 sur 5 km, 12:01, allure 5:12 par km, pouls 148",
